@@ -1,4 +1,4 @@
-# Installation und Konfiguration des BL Touch Sensors (WiP)
+# Installation und Konfiguration des BL Touch Sensors
 
 ## Was wir benötigen
 
