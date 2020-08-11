@@ -92,7 +92,7 @@ Correct polarity is important! The plug must not simply be plugged in. The pins 
 
 ### Test 1
 
-If you now switch on the printer, the tip of the sensor would have to move in and out a few times every second. If it doesn't, there is something wrong with the servo connection.
+If you now switch on the printer, the tip of the sensor should move in and out a few times every second. If it doesn't, there is something wrong with the servo connection.
 
 
 
