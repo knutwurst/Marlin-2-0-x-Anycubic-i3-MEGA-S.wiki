@@ -102,7 +102,7 @@ Die Installation kann wie gewohnt über Cura geschehen. Wenn du dir nicht sicher
 
 ### Test 2
 
-Starte über das Special-Menu das BLTouch Leveling. Nach dem Fahren auf Home hebt die Düse sich an und fährt auf den ersten Punkt bei X40 Y40 und sollte dann die Spitze des Sensors ausfahren. Falls das nicht passiert *SOFORT* den Drucker ausschalten und die Firmware mit der *_11* Markierung probieren. Wenn es dann immer noch nicht klappt, ist die Verkabelung nicht korrekt.
+Starte über das Special-Menu das BLTouch Leveling. Nach dem Fahren auf Home hebt die Düse sich an und fährt auf den ersten Punkt bei X40 Y40 und sollte dann die Spitze des Sensors ausfahren. Falls das nicht passiert **SOFORT** den Drucker ausschalten und die Firmware mit der **_11** Markierung probieren. Wenn es dann immer noch nicht klappt, ist die Verkabelung nicht korrekt.
 
 ## Konfiguration
 
@@ -146,5 +146,6 @@ Hier ist das Auto-Leveling in Action zu sehen:
 
 Sollte sich dein Sensor an einer anderen Stelle befinden, so kannst du nicht nur den Z, sondern auch X und Y Offset mit dem Gcode **M851** ändern.
 
+Außerdem ist meine Variante des Einbaus nur eine von Vielen. Wenn du den Servo-Port für etwas anderes benutzt, kannst du auch einen danebenliegenden Pin verwenden. Der muss dann natürlich in der Firmware angepasst werden. Meine vorkompilierten Firmwareversionen beziehen sich immer auf die von mir vorgeschlagene Pinbelegung.
 
 
