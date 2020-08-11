@@ -85,5 +85,9 @@ Um das Mesh-Leveling vor dem Druck auch zu laden und zu "beachten", muss im Star
 
 Das war's.
 
+## Nachtrag
+
+Sollte sich dein Sensor an einer anderen Stelle befinden, so kannst du nicht nur den Z, sondern auch X und Y Offset mit dem Gcode **M851** ändern.
+
 
 
