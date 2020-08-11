@@ -4,7 +4,7 @@
 
 - BL Touch Sensor (if possible an original and not a China clone, as these work significantly worse and can show extreme deviations over time, so that the bed or the mesh hangs "crooked" afterwards)
 
-- 2x approx. 70cm servo cable extension
+- 2x approx. 100 cm servo cable extension
 
 - soldering iron
 
