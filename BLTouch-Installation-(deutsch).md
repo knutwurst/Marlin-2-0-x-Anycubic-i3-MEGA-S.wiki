@@ -4,7 +4,9 @@
 
 - BL Touch Sensor (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
 
-- 2x ca 100cm Servo-Verlängerung
+- 1x 100cm Servo-Verlängerung
+
+- 1x 50cm Servo-Verlängerung
 
 - Lötkolben
 
