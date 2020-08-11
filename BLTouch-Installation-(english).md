@@ -8,7 +8,7 @@
 
 - 1x 50 cm servo cable extension
 
-- soldering iron
+- Soldering iron
 
 - PC with USB + Pronterface
 
