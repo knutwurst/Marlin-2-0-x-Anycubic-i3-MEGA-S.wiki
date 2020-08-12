@@ -146,7 +146,7 @@ Hier ist das Auto-Leveling in Action zu sehen:
 
 ## Nachtrag
 
-Sollte sich dein Sensor an einer anderen Stelle befinden, so kannst du nicht nur den Z, sondern auch X und Y Offset mit dem Gcode **M851** ändern.
+Sollte sich dein Sensor an einer anderen Stelle befinden, so kannst du nicht nur den Z, sondern auch X und Y Offset mit dem Gcode **M851** ändern. (Siehe: https://marlinfw.org/docs/gcode/M851.html )
 
 Außerdem ist meine Variante des Einbaus nur eine von Vielen. Wenn du den Servo-Port für etwas anderes benutzt, kannst du auch einen danebenliegenden Pin verwenden. Der muss dann natürlich in der Firmware angepasst werden. Meine vorkompilierten Firmwareversionen beziehen sich immer auf die von mir vorgeschlagene Pinbelegung.
 
