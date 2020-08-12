@@ -146,6 +146,6 @@ Here is the auto-leveling in action:
 
 ## Addendum
 
-If your sensor is in a different place, you can change not only the Z, but also the X and Y offset with the Gcode **M851**.
+If your sensor is in a different place, you can change not only the Z, but also the X and Y offset with the Gcode **M851**. (See: https://marlinfw.org/docs/gcode/M851.html )
 
 In addition, my version of the installation is only one of many. If you're using the servo port for something else, you can also use an adjacent pin. Of course, it has to be adjusted in the firmware. My precompiled firmware versions always refer to the pin assignment I suggested.
