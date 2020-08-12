@@ -59,7 +59,7 @@ When routing the cables to the hotend you have to be careful not to tear off the
 
 
 
-When the sensor is properly seated, the retracted tip should look like this. When extended, it must protrude lower than the nozzle.
+When the sensor is properly seated, the retracted tip should look like this. When extended, it must protrude less than the nozzle.
 
 [[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_06.jpg | width = 800px]]
 
