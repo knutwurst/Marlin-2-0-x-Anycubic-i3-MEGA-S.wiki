@@ -144,6 +144,10 @@ Hier ist das Auto-Leveling in Action zu sehen:
 
 [![BLTouch on Youtube](https://img.youtube.com/vi/GLg61QyFz4U/0.jpg)](https://www.youtube.com/watch?v=GLg61QyFz4U)
 
+## Fehlerbehebung
+
+Wenn alles richtig erscheint und das automatische Leveln startet, jedoch beim zweiten Messpunkt stoppt und in Pronterface die Fehlermeldung "Probing Failed" erscheint, so ist dies ein Indiz dafür, dass der Z-Offset nicht korrekt eingestellt wurde und der Sensor plötzlich einen Punkt erreicht, der unterhalb der Nozzle liegt.
+
 ## Nachtrag
 
 Sollte sich dein Sensor an einer anderen Stelle befinden, so kannst du nicht nur den Z, sondern auch X und Y Offset mit dem Gcode **M851** ändern. (Siehe: https://marlinfw.org/docs/gcode/M851.html )
