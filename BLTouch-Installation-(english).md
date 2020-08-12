@@ -100,7 +100,7 @@ If you now switch on the printer, the tip of the sensor should move in and out a
 
 ## Install the firmware
 
-The installation can be done as usual via Cura. If you're not sure which board you have, try the 1.0 (_10 mark) first from here: https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S / # downloads
+The installation can be done as usual via Cura. If you're not sure which board you have, try the 1.0 (_10 mark) first from here: https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/#downloads
 
 ### Test 2
 
