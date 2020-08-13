@@ -142,7 +142,7 @@ That's it
 
 Here is the auto-leveling in action:
 
-[![BLTouch on Youtube](https://img.youtube.com/vi/GLg61QyFz4U/0.jpg)](https://www.youtube.com/watch?v=GLg61QyFz4U)
+[![BLTouch on Youtube](https://img.youtube.com/vi/CsGuqukLUg4/0.jpg)](https://www.youtube.com/watch?v=CsGuqukLUg4)
 
 ## Troubleshooting
 
