@@ -88,7 +88,19 @@ Und dann nach oben unter dem Mainboard hindurch zu dem Servoport legen:
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_09.jpg | width = 800px ]]
 
 
-Wichtig ist die korrekte Polarität! Der Stecker darf nicht einfach aufgesteckt werden. Die Pins müssen erst aus dem Stecker herausgenommen und dann wieder in der oben beschriebenen Reihenfolge eingesteckt werden. +5V ist unten, Masse in der Mitte und der Servo-Pin oben.
+
+Es gibt unterschidliche varianten von Servo Verlängerungen. Am weitesten verbreitet sind Graupner/JR und Futaba:
+
+**weiß / orange   = Signal**
+
+**rot 		= +5V**
+
+**schwarz / braun = Masse/Ground**
+
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/servo_graupner.jpg | width = 400px ]][[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/servo_futaba.jpg | width = 400px ]]
+
+Um den BLTouch nun richtig am Trigorilla Board anzuschliesen muss +5V und –GND getauscht warden. Damit die belegung am Board stimmt. Der Stecker darf nicht einfach aufgesteckt werden. Die Pins müssen erst aus dem Stecker herausgenommen und dann wieder in der oben beschriebenen Reihenfolge eingesteckt werden. +5V ist unten, Masse/GND in der Mitte und der Servo-Pin oben.
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_10.jpg | width = 800px ]]
 
