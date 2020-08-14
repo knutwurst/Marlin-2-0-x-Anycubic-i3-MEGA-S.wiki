@@ -90,6 +90,8 @@ And then put it up under the mainboard to the servo port:
 
 Correct polarity is important! The plug must not simply be plugged in. The pins must first be removed from the connector and then reinserted in the order described above. +5V is down, ground in the middle and the servo pin up.
 
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_switch_cable.jpg | width = 800px ]]
+
 [[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_10.jpg | width = 800px]]
 
 ### Test 1
