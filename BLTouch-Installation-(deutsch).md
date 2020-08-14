@@ -102,6 +102,8 @@ Es gibt unterschidliche varianten von Servo Verlängerungen. Am weitesten verbre
 
 Um den BLTouch nun richtig am Trigorilla Board anzuschliesen muss +5V und –GND getauscht warden. Damit die belegung am Board stimmt. Der Stecker darf nicht einfach aufgesteckt werden. Die Pins müssen erst aus dem Stecker herausgenommen und dann wieder in der oben beschriebenen Reihenfolge eingesteckt werden. +5V ist unten, Masse/GND in der Mitte und der Servo-Pin oben.
 
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_switch_cable.jpg | width = 800px ]]
+
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_10.jpg | width = 800px ]]
 
 ### Test 1
