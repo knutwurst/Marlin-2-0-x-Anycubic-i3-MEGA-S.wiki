@@ -4,7 +4,7 @@ Auf dem Trigorilla (8 Bit) Mainboard kann man verschiedene Motortreiber verwende
 
 Mit BIGTREETECH habe ich sehr schlechte Erfahrungen gemacht, bei denen oftmals von einem 5er Paket ein Treiber defekt und kurzgeschlossen war, so dass der Treiber erst brannte und danach die Sicherung auf dem Board getauscht werden musste.
 
-**1. Drucker Öffnen**
+**1. Drucker öffnen**
 
 Der Blick in den Drucker ist erst einmal erschreckend, doch da auch die Chinesen nur mit Wasser kochen, ist der Inhalt wirklich überschaubar. Oben rechts finden wir das Mainboard, an dem alles angeschlossen ist. Das links ist das Netzteil. Davon lassen wir die Finger.
 
