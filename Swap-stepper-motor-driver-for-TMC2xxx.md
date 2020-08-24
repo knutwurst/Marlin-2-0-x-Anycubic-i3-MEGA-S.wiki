@@ -43,3 +43,7 @@ Since the motor outputs are wired the other way around with TMC drivers, the ste
 If you still feel like it, you can replace the old fan with something quieter. I strongly advise against a printed wind tunnel (Fanduct), as this cannot work with axial fans and the air tends to accumulate in it. Instead, it has proven useful to simply place a quieter fan or two over the board.
 
 [[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/new_mobo_fans.jpg | width = 800px]]
+
+### Troubleshooting
+
+[This way](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/TMC2xxx-troubleshooting-and-mainboard-repair-instructions)
