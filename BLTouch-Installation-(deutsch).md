@@ -10,6 +10,8 @@
 
 - [Lötkolben](https://amzn.to/2YyQZmD) (kauft euch nichts billiges bitte.)
 
+- [Lötzinn mit Flussmittel-Kern](https://amzn.to/3jdh3vo)
+
 - PC mit USB + Pronterface
 
 - Etwas Zeit
