@@ -2,18 +2,19 @@
 
 ## Was wir benötigen
 
-- BL Touch Sensor (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
+- [BL Touch Sensor](https://amzn.to/3lfZe0y) (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
 
-- 1x 100cm Servo-Verlängerung
+- [1x 100cm Servo-Verlängerung](https://amzn.to/3lfN8Vo)
 
-- 1x 50cm Servo-Verlängerung
+- [1x 50cm Servo-Verlängerung](https://amzn.to/2Eo25nI)
 
-- Lötkolben
+- [Lötkolben](https://amzn.to/2YyQZmD) (kauft euch nichts billiges bitte.)
 
 - PC mit USB + Pronterface
 
 - Etwas Zeit
 
+- Optional: [2x Neue Lüfter](https://amzn.to/3j4CM8W)
 
 ## Einbau des Sensors
 
