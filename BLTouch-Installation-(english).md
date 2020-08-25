@@ -2,17 +2,21 @@
 
 ## What we need
 
-- BL Touch Sensor (if possible an original and not a China clone, as these work significantly worse and can show extreme deviations over time, so that the bed or the mesh hangs "crooked" afterwards)
+- [BL Touch Sensor](https://amzn.to/2QkCQVN) (if possible an original and not a China clone, as these work significantly worse and can show extreme deviations over time, so that the bed or the mesh hangs "crooked" afterwards)
 
-- 1x 100 cm servo cable extension
+- [1x 100 cm servo cable extension](https://amzn.to/34CLRSa)
 
-- 1x 50 cm servo cable extension
+- [1x 50 cm servo cable extension](https://amzn.to/2QmPiUT)
 
-- Soldering iron
+- [Soldering iron](https://amzn.to/3jgfywL) (please don't get the cheapest one)
+
+- [Soldering wire with flux core](https://amzn.to/3b6lS7f)
 
 - PC with USB + Pronterface
 
 - Some time
+
+- Optional: [2x new Fans](https://amzn.to/2QppXd6)
 
 
 ## Installation of the sensor
