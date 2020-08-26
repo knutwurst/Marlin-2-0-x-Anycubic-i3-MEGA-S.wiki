@@ -38,7 +38,7 @@ Hierbei sollte die Vref nicht 1,0V unterschreiten, da wir sonst nicht genug Kraf
 
 Da bei TMC Treibern die Motor-Ausgänge genau anders herum verdrahtet sind, würden die Schrittmotoren jetzt in die falsche Richtung laufen. Damit das nicht passiert, installieren wir uns von [hier](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases) die passende Firmware für unseren Drucker, welche **_TMC** im Dateinamen hat. Dies gibt an, dass die Ausgänge der Motortreiber schon invertiert sind.
 
-**7. ENDE***
+**7. ENDE**
 
 Wer jetzt noch Lust hat, kann den alten Lüfter noch gegen etwas leiseres ersetzen. Ich rate hierbei dringend von einem gedruckten Windkanal (Fanduct) ab, da dieser nicht mit Axiallüftern arbeiten kann und die Luft sich darin eher staut. Stattdessen hat es sich als sinnvoll erwiesen, einfach einen oder zwei leisere Lüfer über das Board zu setzen.
 
