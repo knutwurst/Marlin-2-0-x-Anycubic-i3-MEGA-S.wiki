@@ -8,7 +8,7 @@
  G4 S60                                     ; wait 1 minute
  M104 S{material_print_temperature}         ; start heating the hot end
  M190 S{material_bed_temperature}           ; wait for bed
- M109 S{material_print_temperature}         ; wait for Hot end
+ M109 S{material_print_temperature}         ; wait for hotend
  M300 S1000 P500                            ; BEEP heating done
  G28 X0 Y10 Z0                              ; move X/Y to min endstops
  M420 S1                                    ; Enable leveling
