@@ -16,7 +16,9 @@
 
 - Etwas Zeit
 
-- Optional: [2x Neue Lüfter](https://amzn.to/3j4CM8W)
+- Optional: [2x Neue Lüfter](https://amzn.to/3j4CM8W), [Abisolierzange](https://amzn.to/3bdLmQ6) und [Schrumpfschlauch](https://amzn.to/3bbxkOP)*
+
+*Das braucht man alles nicht, aber macht die Arbeit am Drucker so viel einfacher. Kabel kürzen, schneiden, abisolieren, verlöten und wieder mit passendem Schrumpfschlauch isolieren sieht einfach so viel besser aus und ist so viel sicherer, als der Quatsch mit "verdrillen und Klebeband".
 
 ## Einbau des Sensors
 
