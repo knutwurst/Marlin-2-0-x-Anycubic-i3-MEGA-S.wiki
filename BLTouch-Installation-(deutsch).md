@@ -2,21 +2,21 @@
 
 ## Was wir benötigen
 
-- [BL Touch Sensor](https://amzn.to/3lfZe0y) (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
+- [BL Touch Sensor](https://amzn.to/3hUHdmH) (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
 
-- [1x 100cm Servo-Verlängerung](https://amzn.to/3lfN8Vo)
+- [1x 100cm Servo-Verlängerung](https://amzn.to/2EYu11m)
 
-- [1x 50cm Servo-Verlängerung](https://amzn.to/2Eo25nI)
+- [1x 50cm Servo-Verlängerung](https://amzn.to/3brdI9E)
 
-- [Lötkolben](https://amzn.to/2YyQZmD) (kauft euch nichts billiges bitte.)
+- [Lötkolben](https://amzn.to/3gUmkXs) (kauft euch nichts billiges bitte.)
 
-- [Lötzinn mit Flussmittel-Kern](https://amzn.to/3jdh3vo)
+- [Lötzinn mit Flussmittel-Kern](https://amzn.to/35dNYfV)
 
 - PC mit USB + Pronterface
 
 - Etwas Zeit
 
-- Optional: [2x Neue Lüfter](https://amzn.to/3j4CM8W), [Abisolierzange](https://amzn.to/3bdLmQ6) und [Schrumpfschlauch](https://amzn.to/3bbxkOP)*
+- Optional: [2x Neue Lüfter](https://amzn.to/3jL6u3d), [Abisolierzange](https://amzn.to/2Gn6PKR) und [Schrumpfschlauch](https://amzn.to/3hUIH07)*
 
 *Das braucht man alles nicht, aber macht die Arbeit am Drucker so viel einfacher. Kabel kürzen, schneiden, abisolieren, verlöten und wieder mit passendem Schrumpfschlauch isolieren sieht einfach so viel besser aus und ist so viel sicherer, als der Quatsch mit "verdrillen und Klebeband".
 
