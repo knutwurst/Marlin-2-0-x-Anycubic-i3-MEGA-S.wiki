@@ -1,4 +1,4 @@
-# Häufig gesellte Fragen (FAQ):
+# Häufig gestellte Fragen (FAQ):
 
 >Knutwurst, wieso machst du auch noch so eine Firmware? Es gibt doch schon so viele?
 
