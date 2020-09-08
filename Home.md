@@ -24,6 +24,8 @@ Inhalt (Deutsch):
 
 Welcome to the Knutwurst wiki!
 
+Contents (English):
+
 - [Frequently asked questions (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(english))
 
 - [Instructions: Adjust the size of the print bed for the firmware](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
