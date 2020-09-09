@@ -4,6 +4,10 @@ Inhalt (Deutsch):
 
 - [Häufig gestellte Fragen (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(deutsch))
 
+- [Download: Fertige .hex Datei](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
+
+- [Download: Quellcode](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S)
+
 - [Anleitung: Größe des Druckbetts für die Firmware anpassen](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
 
 - [Anleitung: BL Touch Installation](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(deutsch))
@@ -27,6 +31,10 @@ Welcome to the Knutwurst wiki!
 Contents (English):
 
 - [Frequently asked questions (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(english))
+
+- [Download: Ready to use .hex file](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
+
+- [Download: Sourcecode](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S)
 
 - [Instructions: Adjust the size of the print bed for the firmware](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
 
