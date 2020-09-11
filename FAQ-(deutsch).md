@@ -46,7 +46,7 @@ Nein, lade dir einfach die korrekte Version herunter. Trotzdem solltest du die S
 
 >Das Mesh-Leveling scheint keine Wirkung zu haben oder die Düse kratzt ins Heizbett
 
-Du musst in deinen Startcode noch eintragen, dass das Mesh geladen und aktiviert werden soll. Dies tust du, indem du indem du die Zeilt **M420 S1** nach dem **G28** in deinem Startcode im Slicer einträgst.
+Du musst in deinen Startcode noch eintragen, dass das Mesh geladen und aktiviert werden soll. Dies tust du, indem du die Zeile **M420 S1** nach dem **G28** in deinem Startcode im Slicer einträgst.
 
 >Ich habe M420 S1 im Startcode, aber wenn ich einen alten gcode drucken will, ignoriert der Drucker das Mesh-Leveling.
 
@@ -60,4 +60,4 @@ Bei deinem (und auch allen anderen) Touchdisplay sieht das anders aus. Das Touch
 
 Es besteht ein 1-zu-1 Mapping zwischen den Befehlen, die das Mainboard umsetzen kann (Setze Temperatur auf Wert x, Bewege Motor um 10 mm nach rechts etc). Stellst du die Temperatur im Display auf 200°C ein, schickst du eigentlich nur einen Gcode wie z.B. "M104 T1 S200", was schon im Display vorhanden sein muss.
 
-Bei diesem Mapping ist man eben darauf angewiesen, dass die Funktionen, die man nutzen will, auch im Display vorhanden sind. Und leider ist nicht viel drin. Die Dateiliste ist das einzige(!) über das man einigermaßen die Kontrolle hat, da sie dynamisch angezeigt wird. Leider muss man deswegen leider auch diese dämlichen Eigenarten in Kauf nehmen, wie die Tatsache, dass nach einem Bestätigen/Aktualisieren die Liste neu aufgebaut wird und somit oben beginnt.
+Bei diesem Mapping ist man eben darauf angewiesen, dass die Funktionen, die man nutzen will, auch im Display vorhanden sind. Und leider ist nicht viel drin. Die Dateiliste ist das Einzige(!) über das man einigermaßen die Kontrolle hat, da sie dynamisch angezeigt wird. Leider muss man deswegen auch diese Eigenarten in Kauf nehmen, wie die Tatsache, dass nach einem Bestätigen/Aktualisieren die Liste neu aufgebaut wird und somit oben beginnt.
