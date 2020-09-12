@@ -20,7 +20,7 @@
 
 *Das braucht man alles nicht, aber macht die Arbeit am Drucker so viel einfacher. Kabel kürzen, schneiden, abisolieren, verlöten und wieder mit passendem Schrumpfschlauch isolieren sieht einfach so viel besser aus und ist so viel sicherer, als der Quatsch mit "verdrillen und Klebeband".
 
-*Die mit Sternchen (*) gekennzeichneten Links sind Provisions-Links, auch Affiliate-Links genannt. Niemand ist gezwungen draufzuklicken und darüber zu kaufen, doch wer es macht bringt Amazon dazu, mir ein paar Cent für Werbekosten zu erstatten. Ihr habt davon keinen Nachteil und die Artikel sind auch nicht teurer oder ähnliches.
+*Die mit Sternchen * gekennzeichneten Links sind Provisions-Links, auch Affiliate-Links genannt. Niemand ist gezwungen draufzuklicken und darüber zu kaufen, doch wer es macht bringt Amazon dazu, mir ein paar Cent für Werbekosten zu erstatten. Ihr habt davon keinen Nachteil und die Artikel sind auch nicht teurer oder ähnliches.
 
 ## Einbau des Sensors
 
