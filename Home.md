@@ -20,8 +20,6 @@ Inhalt (Deutsch):
 
 - [Start- und Endcode für Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
 
-_* Ich bitte zu beachten, dass in den Anleitungsartikeln teilweise Amazon-Affiliate-Links eingebaut sind. Niemand ist gezwungen draufzuklicken und darüber zu kaufen, doch wer es macht bringt Amazon dazu, mir ein paar Cent für Werbekosten zu erstatten. Ihr habt davon keinen Nachteil und die Artikel sind auch nicht teurer oder ähnliches._
-
 ---
 
 
@@ -47,5 +45,3 @@ Contents (English):
 - [Question: Installation of external MOSFETs](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Should-I-install-external-MOSFETs%3F)
 
 - [Start and end code for Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
-
-_* Please note that some of the instruction articles contain Amazon affiliate links. Nobody is forced to click on it and buy from it, but who does it makes Amazon reimburse me a few cents for advertising costs. You have no disadvantage from this and the articles are not more expensive or anything like that._
