@@ -1,8 +1,10 @@
 # Einbau
 
-Auf dem Trigorilla (8 Bit) Mainboard kann man verschiedene Motortreiber verwenden. Unter anderem die TMC2100, TMC2208, TMC2225 und TMC2209. Ich rate hier ausdrücklich zu Markenprodukten und zu den TMC2208 Treibern von [FYSETC](https://amzn.to/2Dtvs7I), [MKS](https://amzn.to/3blyGGG) oder [WATTERROTT](https://amzn.to/2QTQ5Na). TMC2225 sind nur TMC2208 in einem anderen Gehäuse. TMC2209 haben ein paar nette Features, die man aber nur mit UART und einem anderen Board nutzen kann. Sie laufen, aber es wäre rausgeworfenes Geld, sie zu kaufen. TMC2100 sind die "alten". Sie funktionieren und sind teilweise spottbillig zu bekommen. Sie werden etwas heißer als TMC2208, aber verrichten ihren Dienst genau so gut.
+Auf dem Trigorilla (8 Bit) Mainboard kann man verschiedene Motortreiber verwenden. Unter anderem die TMC2100, TMC2208, TMC2225 und TMC2209. Ich rate hier ausdrücklich zu Markenprodukten und zu den TMC2208 Treibern von [FYSETC*](https://amzn.to/2Dtvs7I), [MKS*](https://amzn.to/3blyGGG) oder [WATTERROTT*](https://amzn.to/2QTQ5Na). TMC2225 sind nur TMC2208 in einem anderen Gehäuse. TMC2209 haben ein paar nette Features, die man aber nur mit UART und einem anderen Board nutzen kann. Sie laufen, aber es wäre rausgeworfenes Geld, sie zu kaufen. TMC2100 sind die "alten". Sie funktionieren und sind teilweise spottbillig zu bekommen. Sie werden etwas heißer als TMC2208, aber verrichten ihren Dienst genau so gut.
 
 Mit BIGTREETECH habe ich sehr schlechte Erfahrungen gemacht, bei denen oftmals von einem 5er Paket ein Treiber defekt und kurzgeschlossen war, so dass der Treiber erst brannte und danach die Sicherung auf dem Board getauscht werden musste. Zudem werden diese gern als "V2" oder "V3" beworben, was es schlichtweg nicht gibt. Die originalen Versionen der TMC2208 SilentStepSticks sind v1.0 (Normale Step/Dir Version) oder v1.2 (mit UART Unterstützung).
+
+*Die mit Sternchen gekennzeichneten Links sind Provisions-Links, auch Affiliate-Links genannt. Niemand ist gezwungen draufzuklicken und darüber zu kaufen, doch wer es macht bringt Amazon dazu, mir ein paar Cent für Werbekosten zu erstatten. Ihr habt davon keinen Nachteil und die Artikel sind auch nicht teurer oder ähnliches.
 
 **1. Drucker öffnen**
 
