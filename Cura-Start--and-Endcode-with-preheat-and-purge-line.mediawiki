@@ -12,7 +12,7 @@
  M300 S1000 P500                            ; BEEP heating done
  G28 X0 Y10 Z0                              ; move X/Y to min endstops
  M420 S1                                    ; Enable leveling
- M420 Z2                                    ; Set leveling fading height to 2 mm
+ M420 Z2.0                                  ; Set leveling fading height to 2 mm
  G0 Z0.15                                   ; lift nozzle a bit
  G0 Y15                                     ; go away from clips
  G92 E0                                     ; zero the extruded length
