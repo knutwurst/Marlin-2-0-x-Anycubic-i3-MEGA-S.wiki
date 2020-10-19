@@ -1,5 +1,9 @@
 # Frequently asked questions (FAQ):
 
+> My printer freezes/hangs. It does not display an error message. What should I do?
+
+Connect a PC via USB and start [Pronterface](http://www.pronterface.com) or Octoprint. Start a print and look at the console output. The error message is displayed here. There is no point in troubleshooting without looking at the message in the console. Therefore, this should always be the first step when an error occurs.
+
 >Knutwurst, why do you also make such a firmware? Aren't there so many already?
 
 Because I haven't seen any that don't contain the stupid bugs, such as that it crashes if you have files with special characters on the SD card.
