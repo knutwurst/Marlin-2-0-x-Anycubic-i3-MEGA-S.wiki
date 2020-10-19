@@ -2,7 +2,7 @@
 
 >Mein Drucker bleibt stehen/hängt sich auf. Er zeigt keine Fehlermeldung an. Was soll ich machen?
 
-Verbinde einen PC über USB und starte Pronterface oder Octoprint. Starte einen Druck und schaue dir die Konsolenausgabe an. Die Fehlermeldung wird hier angezeigt. 
+Verbinde einen PC über USB und starte Pronterface oder Octoprint. Starte einen Druck und schaue dir die Konsolenausgabe an. Die Fehlermeldung wird hier angezeigt. Es lohnt sich nicht, auf Fehlersuche zu gehen, ohne sich die Meldung in der Konsole anzuschauen. Daher sollte das immer der erste Schritt sein, wenn ein Fehler auftritt.
 
 >Knutwurst, wieso machst du auch noch so eine Firmware? Es gibt doch schon so viele?
 
