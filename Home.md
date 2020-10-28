@@ -16,6 +16,8 @@ Inhalt (Deutsch):
 
 - [Anleitung: Firmware selbst kompilieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Howto:-Compile-Firmware-with-PlatformIO)
 
+- [Anleitung: Linear Advance konfigurieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/How-to-configure-Linear-Advance)
+
 - [Fragestellung: Einbau externer MOSFETs](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Soll-ich-externe-MOSFETs-einbauen%3F)
 
 - [Start- und Endcode für Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
@@ -42,6 +44,9 @@ Contents (English):
 - [Instructions: Repair in the event of an error](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/TMC2xxx-troubleshooting-and-mainboard-repair-instructions)
 
 - [Instructions: compile the firmware yourself](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Howto:-Compile-Firmware-with-PlatformIO)
+
+- [Instructions: Configure Linear Advance](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/How-to-configure-Linear-Advance)
+
 
 - [Question: Installation of external MOSFETs](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Should-I-install-external-MOSFETs%3F)
 
