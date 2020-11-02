@@ -1,3 +1,5 @@
+For more information about every single Line, please visit https://marlinfw.org/meta/gcode/
+
 *Startcode
 
  G21                                        ; metric values
