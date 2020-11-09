@@ -4,8 +4,6 @@
 
 Wenn das passiert ist, muss man sich leider neue Treiber kaufen, da mindestens einer und oftmals sogar mehrere dabei sterben :( Das Trigorilla Mainboard lässt sich aber relativ einfach wiederbeleben, weil in 95% der Fälle nur die Zener-Diode (5,1V 1W Z-Diode) durchbrennt. Sie hat die Kennung **733A** was auch den Typ angibt. Hier kann man jetzt SMD (surface mount device) kaufen, wie z.B. die SMAZ5V1-13-F, oder man macht es wie ich und kauft sich ein 100er Pack von den 1N4733 Glas-Dioden, knipst die Beinchen ab und lötet sie einfach auf das Board. Die Bauform ist dann zwar nicht ideal, aber die sind einfacher zu bekommen und eben billiger. ;)
 
-*Die mit Sternchen gekennzeichneten Links sind Provisions-Links, auch Affiliate-Links genannt. Niemand ist gezwungen draufzuklicken und darüber zu kaufen, doch wer es macht bringt Amazon dazu, mir ein paar Cent für Werbekosten zu erstatten. Ihr habt davon keinen Nachteil und die Artikel sind auch nicht teurer oder ähnliches.
-
 Folgendes Bild zeigt ein heiles Board mit noch intakter Diode:
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/diode_closeup.jpg | width = 800px ]]
