@@ -4,7 +4,9 @@
 
 - Middle: The original DGUS II TFT with T5 Dualcore ARM Microcontroller and OpenSource Firmware. This TFT can also be found in the Anycubic 4MAX.
 
-- Right: The "new" Mega S and Mega P TFT, which was introduced in Mid 2020. Almost the same Interface like the DGUS II, but without animated Buttons. It's also closed source, based on a STM32F103 single core ARM Microcontroller. Maybe a DGUS Clone. It also has a filename sanitizer built in, which does not allow displaying anything else but gcode files.
+- Right: The "new" Anycubic 0.0.2 Mega S and Mega P TFT, which was introduced in Mid 2020. Almost the same Interface like the DGUS II, but without animated Buttons. It's also closed source, based on a STM32F103 single core ARM Microcontroller. Maybe a DGUS Clone. It also has a filename sanitizer built in, which does not allow displaying anything else but gcode files.
+
+**Update 03/2021: The Anycubic 0.0.2 TFT is also used in the newer MEGA X! If you have a Mega X and the Special Menu is not shown, use the MEGA_X_DGUS Release.**
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/anycubic_touchscreen_front.jpg | width = 1000px ]]
 
