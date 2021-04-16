@@ -8,7 +8,7 @@
 
 **Update 03/2021: The Anycubic 0.0.2 TFT is also used in the newer MEGA X and latest CHIRON Model! If you have a Mega X or Chiron and the Special Menu is not shown, use the MEGA_X_DGUS / CHIRON_DGUS Release.**
 
-**Update 04/2021: It might be, that your MEGA X TFT gets stuck sometimes or plays some music. In that case you might need a [Firmware Update](https://drive.google.com/file/d/1Y_tDP4uFZ7ubmWo6Uhsh19vA4Wg1v6ij/). Just extract the zip and put the DWIN_SET Folder onto a MicroSD card. Put it into the card slot on the back of your TFT and boot up your printer. The Update takes place automatically.
+**Update 04/2021: It might be, that your MEGA X TFT gets stuck sometimes or plays some music. In that case you might need a [Firmware Update](https://drive.google.com/file/d/1Y_tDP4uFZ7ubmWo6Uhsh19vA4Wg1v6ij/). Just extract the zip and put the DWIN_SET Folder onto a MicroSD card. Put it into the card slot on the back of your TFT and boot up your printer. The Update takes place automatically.**
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/anycubic_touchscreen_front.jpg | width = 1000px ]]
 
