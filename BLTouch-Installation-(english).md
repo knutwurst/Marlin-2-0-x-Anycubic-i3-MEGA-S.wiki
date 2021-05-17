@@ -18,7 +18,6 @@
 
 - Optional: 2x new Fans
 
-*The links marked with an asterisk are affiliate links. Nobody is forced to click on it and buy from it, but who does it makes Amazon reimburse me a few cents for advertising costs. You have no disadvantage from this and the articles are not more expensive or anything like that.
 
 ## Installation of the sensor
 
