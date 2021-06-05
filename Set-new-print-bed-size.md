@@ -1,4 +1,5 @@
 The Firmware sets a new (larger) print bed size, so you can use the entire Ultrabase for your prints.
+
 **THIS APPLIES ONLY FOR MEGA S AND MEGA PRO!**
 
 **X (Width) = 225 mm**
