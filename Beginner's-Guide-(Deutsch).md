@@ -154,7 +154,7 @@ Analog dazu verändert oder erweitert sich der Dateiname in Abhängigkeit der ge
 
 ### Beispiel 2:
  
-Ein Anycubic Mega S der zweiten Generation, bei dem alle Motortreiber durch TMC2208 ersetzt wurden und welcher ein Display besitzt, welches sich eindeutig als Anycubic 0.0.2 identifizieren lässt (Blauer Hintergrund, keine Animationen, Gelbe Schrift). Außerdem wurde ein BLTouch Sensor nach Anleitung installiert und an einem Trigorilla 0.0.2 angeschlossen: **MEGA_S__DGUS_TMC_BLT_10_1.2.0.hex**
+Ein Anycubic Mega S der zweiten Generation, bei dem alle Motortreiber durch TMC2208 ersetzt wurden und welcher ein Display besitzt, welches sich eindeutig als Anycubic 0.0.2 identifizieren lässt (Blauer Hintergrund, keine Animationen, Gelbe Schrift). Außerdem wurde ein BLTouch Sensor nach Anleitung installiert und an einem Trigorilla 0.0.2 angeschlossen: **MEGA_S_DGUS_TMC_BLT_10_1.2.0.hex**
 
 Jetzt wissen wir, welche Firmware wir brauchen und laden sie herunter:
 
