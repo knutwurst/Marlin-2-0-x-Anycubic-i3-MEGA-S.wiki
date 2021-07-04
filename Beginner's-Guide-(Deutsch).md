@@ -173,7 +173,7 @@ Im Fenster, was sich geöffnet hat, wählen wir unseren Drucker aus und klicken 
 
 ![install_cura_02](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/install_cura_02.jpg)
 
-Ist der Drucker korrekt mit dem PC Verbunden, lässt sich der "Upload Custom Firmware" Button betätigen und die eben heruntergeladene .hex Datei auswählen.
+Ist der Drucker korrekt mit dem PC verbunden, lässt sich der "Upload Custom Firmware" Button betätigen und die eben heruntergeladene .hex Datei auswählen.
 
 ![install_cura_03](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/install_cura_03.jpg)
 
