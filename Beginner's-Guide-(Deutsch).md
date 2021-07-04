@@ -107,7 +107,7 @@ Pinbelegung des Servo Ports:
 
 ### Trigorilla 0.0.3
 
-Die dritte Version des Trigorilla Mainboards wird bis heute verbaut. Erkennbar ist es am fehlenden Logo und der Versionsnummer 0.0.3 und an den grünen großen Klemmen für die Stromversorgung. Außerdem ist die Display-Hub Platine in das Board integriert, so dass das Display und der SD Kartenleser mit einem Flachbandkabel direkt angeschlossen werden können. Die Pinbelegung für den Servo-Anschluss hat sich wieder nicht geändert, so dass auch dieses Board sich wie ein Trigorilla 1.0 verhält.
+Die dritte Version des Trigorilla Mainboards wird bis heute verbaut. Erkennbar ist es am neuen Logo und der Versionsnummer 0.0.3 und an den grünen großen Klemmen für die Stromversorgung. Außerdem ist die Display-Hub Platine in das Board integriert, so dass das Display und der SD Kartenleser mit einem Flachbandkabel direkt angeschlossen werden können. Die Pinbelegung für den Servo-Anschluss hat sich wieder nicht geändert, so dass auch dieses Board sich wie ein Trigorilla 1.0 verhält.
 
 Pinbelegung des Servo Ports: 
 - SERVO0_PIN 7
