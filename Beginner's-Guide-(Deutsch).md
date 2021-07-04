@@ -4,15 +4,15 @@
 Diese Firmware arbeitet auf vielen 3D Druckern der Marke Anycubic, in welchen ein "Trigorilla" Mainboard mit einem Atmega2560 verbaut wurde.
 
 Unterstützt werden aktuell (Stand Juli 2021):
-- i3 Mega (erste Generation mit nur einem Z-Endschalter)
-- i3 Mega (zweite Generation mit zwei Z-Endschaltern)
-- Mega S (erste Generation mit Anycubic 1.0 Display)
-- Mega S (zweite Generation mit Anycubic 0.0.2 Display)
-- Mega X (erste Generation mit DWIN/DGUS II Display)
-- Mega X (zweite Generation mit Anycubic 0.0.2 Display)
-- Mega Pro
-- Chiron (erste Generation mit Anycubic 1.0 Display)
-- Chiron (zweite Generation mit Anycubic 0.0.2 Display)
+- **i3 Mega** (erste Generation mit nur einem Z-Endschalter)
+- **i3 Mega** (zweite Generation mit zwei Z-Endschaltern)
+- **Mega S** (erste Generation mit Anycubic 1.0 Display)
+- **Mega S** (zweite Generation mit Anycubic 0.0.2 Display)
+- **Mega X** (erste Generation mit DWIN/DGUS II Display)
+- **Mega X** (zweite Generation mit Anycubic 0.0.2 Display)
+- **Mega Pro**
+- **Chiron**(erste Generation mit Anycubic 1.0 Display)
+- **Chiron** (zweite Generation mit Anycubic 0.0.2 Display)
 
 Bei jedem Drucker ist es möglich, diesen im Originalzustand zu betreiben, oder alle Schrittmotortreiber gegen TMC22xx auszutauschen. Außerdem lassen sich bei allen Druckern der MEGA Serie recht einfach Autoleveling-Sensoren wie den BLTocuch nachrüsten.
 
