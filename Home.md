@@ -33,6 +33,8 @@ Welcome to the Knutwurst wiki!
 
 Contents (English):
 
+- [Beginner's Guide](- [Einsteiger Leitfaden](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Beginner's-Guide-(English))
+
 - [Frequently asked questions (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(english))
 
 - [Download: Sourcecode/Hex](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S)
