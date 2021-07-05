@@ -14,7 +14,7 @@ Unterstützt werden aktuell (Stand Juli 2021):
 - **Chiron** (erste Generation mit Anycubic 1.0 Display)
 - **Chiron** (zweite Generation mit Anycubic 0.0.2 Display)
 
-Bei jedem Drucker ist es möglich, diesen im Originalzustand zu betreiben, oder alle Schrittmotortreiber gegen TMC22xx auszutauschen. Außerdem lassen sich bei allen Druckern der MEGA Serie recht einfach Autoleveling-Sensoren wie den BLTouch nachrüsten.
+Bei jedem Drucker ist es möglich, diesen im Originalzustand zu betreiben, oder [alle Schrittmotortreiber gegen TMC22xx auszutauschen](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Schrittmotortreiber-gegen-TMC2xxx-tauschen). Außerdem lassen sich bei allen Druckern der MEGA Serie recht einfach [Autoleveling-Sensoren wie den BLTouch](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(deutsch)) nachrüsten.
 
 Sollte eines dieser Upgrades auf den eigenen Drucker zutreffen, muss hierfür jeweils eine spezielle Firmwareversion installiert werden.
 
