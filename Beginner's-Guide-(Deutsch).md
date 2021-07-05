@@ -233,7 +233,7 @@ Dieser Schritt ist optional. Wer möchte, kann sich hier meinen persönlichen St
 
 https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line
 
-## 9. Extruder Kalibrieren
+## 9. Extruder kalibrieren
 
 Auch dieser Schritt ist optional und sollte nur durchgeführt werden, wenn der Extruder verändert oder gewechselt wurde. Im Normalfall sind alle gängigen Extruder schon in der Firmware eingetragen. Sollte man aber feststellen, dass deutlich zu viel oder zu wenig Filament gefördert wird, kann man den Extruder noch kalibrieren.
 
