@@ -227,5 +227,9 @@ Um das beste Druckergebnis zu erzielen, was mit einem 16 Mhz Atmel Mikrocontroll
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/max_resolution_cura.jpg | width = 600px ]]
 
 
+## 8. Start- und Endcode
 
+Dieser Schritt ist optional. Wer möchte, kann sich hier meinen persönlichen Start- und Endcode für Cura anschauen. Die Erklärung befindet sich in den Kommentaren. Wenn ein Gcode unklar ist, empfehle ich, die offizielle Marlin-Dokumentation (auch dort verlinkt) zu lesen.
+
+https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line
 
