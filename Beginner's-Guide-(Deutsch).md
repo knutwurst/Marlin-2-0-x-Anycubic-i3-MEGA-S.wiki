@@ -256,6 +256,8 @@ Dieser Punkt ist ebenso optional!
 
 Der PID Controller (proportional–integral–derivative controller) steuert zuverlässig die Heizung von Bett und Düse. Durch das "Tuning" werden die von mir voreingestellten Werte überschrieben und die Heizung neu eingemessen. Dies ist wichtig, wenn man deutlich höhere Temperaturen druckt und dadurch eventuell Schwankungen entstehen.
 
-Das Standard-PID-Tuning kann direkt aus dem Special-Menu ausgeführt werden und dauert mehrere Minuten. Ein Piepen bestätigt das erfolgreiche Tuning. 
+Das Standard-PID-Tuning kann direkt aus dem Special-Menu ausgeführt werden und dauert mehrere Minuten. Ein Piepen bestätigt das erfolgreiche Tuning.
+
+![manual_specialmenu_pid](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/manual_specialmenu_pid.jpg)
 
 Es ist aber wichtig zu wissen, dass unter gewissen Umständen (sehr hohe oder sehr niedrige Umgebungstemperatur) das PID Tuning das Heizverhalten sogar verschlechtert. Hier ist es dann notwendig, die Default/Standard Werte wieder zu laden.
