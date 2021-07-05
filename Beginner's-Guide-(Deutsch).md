@@ -222,7 +222,7 @@ Hierzu sind zwei Einstellungen sehr wichtig:
 
 ### Auflösung und Abweichung
 
-Um das beste Druckergebnis zu erzielen, was mit einem 16 Mhz Atmel Mikrocontroller, wie er auf dem Trigorilla Mainboard verbaut ist, möglich ist, muss die Auflösung und Abweichung im Slicer begrenzt werden. Die Werte, welche das Standard-Profil von Cura für den i3 Mega bereitstellt, sind nicht an die Rechenleistung angepasst und können bei langgezogenen Kurven zu Stottern und unschönen Blobs führen. Prusa selbst gibt daher eine noch niedrigere Auflösung für den Prusa i3 vor, doch die nachfolgenden Werte haben sich als ideal herausgestellt.
+Um das beste Druckergebnis zu erzielen, was mit einem 16 MHz Atmel Mikrocontroller, wie er auf dem Trigorilla Mainboard verbaut ist, möglich ist, muss die Auflösung und Abweichung im Slicer begrenzt werden. Die Werte, welche das Standard-Profil von Cura für den i3 Mega bereitstellt, sind nicht an die Rechenleistung angepasst und können bei langgezogenen Kurven zu Stottern und unschönen Blobs führen. Prusa selbst gibt daher eine noch niedrigere Auflösung für den Prusa i3 vor, doch die nachfolgenden Werte haben sich als ideal herausgestellt.
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/max_resolution_cura.jpg | width = 600px ]]
 
