@@ -243,7 +243,7 @@ Hierzu gibt es im Internet viele Anleitungen, doch im Grunde kann man jede Aussa
 
 > G1 E100 (100mm Filament fördern)
 
-Wenn jetzt statt der angegebenen 100mm zu viel oder zu wenig gefördert wird, verändert man mit
+Wenn jetzt statt der angegebenen 100mm zu viel oder zu wenig gefördert wird, verändert man mit folgenden Befehlen die Mikroschritte, die man für einen Millimeter benötigt.
 
 > M92 Exx.x (neuen Wert setzen)
 > M500 (speichern)
