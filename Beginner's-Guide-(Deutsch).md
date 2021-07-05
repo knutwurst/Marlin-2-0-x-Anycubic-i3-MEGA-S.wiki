@@ -200,6 +200,8 @@ Um einzelne Menüpunkte zu bestätigen, drückt man nun nicht wie gewohnt auf di
 
 Im Special Menu wählen wir jetzt zuerst "Load FW Defaults" (Firmware Grundeinstellungen) und bestätigen mit dem Kreis. Das Ausführen wird mit einem Piepton quittiert.
 
+![manual_specialmenu_saveeeprom](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/manual_specialmenu_saveeeprom.jpg)
+
 Danach können wir die gerade geladenen Einstellungen speichern und somit das Setup abschließen. Hierzu wählen wir "Save EEPROM" und bestätigen wieder mit dem Kreis. Auch hier ertönt ein Piepton.
 
 Die Grundeinstellung ist somit abgeschlossen und theoretisch kann nun schon gedruckt werden.
