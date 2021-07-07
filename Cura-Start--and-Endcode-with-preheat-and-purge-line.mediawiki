@@ -16,6 +16,7 @@ For more information about every single Line, please visit https://marlinfw.org/
  M420 S1                                    ; Enable leveling
  M420 Z2.0                                  ; Set leveling fading height to 2 mm
  G0 Z0.15                                   ; lift nozzle a bit
+ G0 Y10                                     ; move 10mm in Y to prevent a crash with bed clips
  G92 E0                                     ; zero the extruded length
  G1 X50 E25 F500                            ; Extrude 25mm of filament in a 5cm line.
  G92 E0                                     ; zero the extruded length again
