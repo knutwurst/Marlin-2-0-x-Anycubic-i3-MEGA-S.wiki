@@ -1,5 +1,19 @@
 # Einsteiger-Leitfaden
 
+## Inhalt:
+
+* [1. Identifikation des Druckers](#1-identifikation-des-druckers)
+* [2. Identifikation des Displays](#2-identifikation-des-displays)
+* [3. Identifikation des Mainboards](#3-identifikation-des-mainboards)
+* [4. Download der richtigen Firmware](#4-download-der-richtigen-firmware)
+* [5. Installation der Firmware](#5-installation-der-firmware)
+* [6. Grundeinstellungen laden](#6-grundeinstellungen-laden)
+* [7. Slicer (Cura) einstellen](#7-slicer-cura-einstellen)
+* [8. Start- und Endcode](#8-start--und-endcode)
+* [9. Extruder kalibrieren](#9-extruder-kalibrieren)
+* [10. PID Tuning](#10-pid-tuning)
+ 
+
 ## 1. Identifikation des Druckers
 Diese Firmware arbeitet auf vielen 3D Druckern der Marke Anycubic, in welchen ein "Trigorilla" Mainboard mit einem Atmega2560 verbaut wurde.
 
