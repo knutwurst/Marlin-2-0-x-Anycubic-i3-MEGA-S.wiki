@@ -70,7 +70,7 @@
 
 >Bei diesem Mapping ist man eben darauf angewiesen, dass die Funktionen, die man nutzen will, auch im Display vorhanden sind. Und leider ist nicht viel drin. Die Dateiliste ist das Einzige(!) über das man einigermaßen die Kontrolle hat, da sie dynamisch angezeigt wird. Leider muss man deswegen auch diese Eigenarten in Kauf nehmen, wie die Tatsache, dass nach einem Bestätigen/Aktualisieren die Liste neu aufgebaut wird und somit oben beginnt.
 
-## Seit den TMC2208 Treibern und der Knutwurst Firmware bekomme ich immer an einer Stelle Layershifts
+## Seit den TMC2208 Treibern und der Knutwurst Firmware bekomme ich immer an einer Stelle Layershifts oder der Extruder bleibt irgenwann stehen
 
 >Dies ist ein weit verbreitetes Problem, wenn die Motortreiber überhitzen oder bei hohen Temperaturen nicht die benötigte Leistung zu den Motoren freigeben. 
 
