@@ -293,6 +293,11 @@ Das Standard-PID-Tuning kann direkt aus dem Special-Menu ausgeführt werden und 
 
 Es ist aber wichtig zu wissen, dass unter gewissen Umständen (sehr hohe oder sehr niedrige Umgebungstemperatur) das PID Tuning das Heizverhalten sogar verschlechtert. Hier ist es dann notwendig, die Default/Standard Werte wieder zu laden.
 
+***
+
+## Schlusswort
+
+Diese Seite, sowie diverse Einbauanleitungen, häufig gestellte Fragen etc findet man auch im [**Wiki**](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
 
 ***
 
