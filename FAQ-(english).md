@@ -70,7 +70,7 @@
 
 >With this mapping, you have to rely on the functions you want to use also being available in the display. And unfortunately there isn't much in it. The file list is the only one (!) Over which you have some control, as it is displayed dynamically. Unfortunately, you have to accept these stupid quirks, such as the fact that after a confirmation / update the list is rebuilt and thus starts at the top.
 
-## I get layer shifts after installing TMC2208 stepper drivers - HELP!
+## I get layer shifts and/or the Extruder stop working after installing TMC2208 stepper drivers - HELP!
 
 >This is a common problem when the motor drivers overheat or fail to deliver the required power to the motors at high temperatures.
 
