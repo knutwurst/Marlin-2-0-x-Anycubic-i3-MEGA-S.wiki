@@ -176,7 +176,7 @@ An Anycubic Mega S of the second generation, in which all motor drivers have bee
 
 Now we know what firmware we need and download it:
 
-[**DOWNLOAD**] (https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
+[**DOWNLOAD**](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
 
 
 ## 5. Install the firmware
