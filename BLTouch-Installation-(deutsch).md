@@ -16,6 +16,8 @@
 
 - Etwas Zeit
 
+- Optional: [2x neue Lüfter](https://s.click.aliexpress.com/e/_AYCmFg)
+
 (Die mit * markierten Links sind affiliate-Links zu Aliexpress. Ihr könnte natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
 
 ## Einbau des Sensors
