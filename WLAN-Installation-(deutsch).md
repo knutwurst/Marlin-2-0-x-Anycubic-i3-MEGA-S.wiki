@@ -4,7 +4,7 @@ Dieser Abschnitt basiert auf dem großartigen Projekt [ESP3D](https://github.com
 
 ## Was wir benötigen
 
-- Anycubic 3D Drucker mit [Knutwurst's Hybrid Firmware ab Version 1.3.0 Beta 3](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
+- Anycubic 3D Drucker mit Knutwurst's MEGA Hybrid Firmware ab [Version 1.3.0 Beta 3](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
 
 - [ESP3D Firmware](https://github.com/knutwurst/ESP3D/releases) für das ESP01 Modul.
 
