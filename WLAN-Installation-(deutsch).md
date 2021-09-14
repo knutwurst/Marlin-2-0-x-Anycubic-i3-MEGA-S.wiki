@@ -1,5 +1,7 @@
 # Installation und Konfiguration eine ESP8266 WLAN Moduls
 
+Dieser Abschnitt basiert auf dem großartigen Projekt von 
+
 ## Was wir benötigen
 
 - Anycubic 3D Drucker mit [Knutwurst's Hybrid Firmware ab Version 1.3.0 Beta 3](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
@@ -32,5 +34,22 @@
 
 ### Konfiguration
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_02.jpg | width = 800px ]]
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_01.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_02.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_03.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_04.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_05.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_01.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_02.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_03.jpg | width = 800px ]]
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_04.jpg | width = 800px ]]
+
 
