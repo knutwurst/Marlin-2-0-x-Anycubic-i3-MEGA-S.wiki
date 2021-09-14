@@ -44,7 +44,7 @@ Die einzelnen Dupont-Stecker werden nun passend zur Beschriftung jeweils auf RX,
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_04.jpg | width = 800px ]]
 
-Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der o.g. Klebepads verwendet. Normales doppelseitiges Klebeband ist zu dünn und die Kontakte auf der Unterseite würden das Gehäuse berühren.
+Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der o.g. Klebepads verwendet. Normales doppelseitiges Klebeband ist zu dünn und die Kontakte auf der Unterseite würden das Gehäuse berühren. Durch das Anbringen des WLAN Moduls außen am Gehäuse ist es später auch nicht nötig, bei Firmewareupdates den Drucker zu öffnen. Einfach das ESP01 Modul abziehen, flashen und wieder einstecken.
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP_05.jpg | width = 800px ]]
 
@@ -56,11 +56,11 @@ Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der
 
 Wichtig ist, die Baudrate auf genau 500.000 zu stellen, da dies die Geschwindigkeit des neuen UART Interfaces des Druckers ist. Danach sollte es möglich sein, die Daten des Druckers auszulesen und zu verändern.
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_00.jpg | width = 800px ]]
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_00.jpg | width = 600px ]]
 
 Nachfolgende Bilder zeigen das Webinterface in der Übersicht und in den spezifischen Druckereinstellungen. Sehr hilfreich empfinde ich die Möglichkeit, alle Parameter und auch das Mesh direkt über WLAN jederzeit ändern zu können. 
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_01.jpg | width = 800px ]]
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_01.jpg | width = 1280px ]]
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_02.jpg | width = 800px ]]
 
