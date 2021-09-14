@@ -54,9 +54,11 @@ Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der
 
 ### Konfiguration
 
-
+Wichtig ist, die Baudrate auf genau 500.000 zu stellen, da dies die Geschwindigkeit des neuen UART Interfaces des Druckers ist. Danach sollte es möglich sein, die Daten des Druckers auszulesen und zu verändern.
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_00.jpg | width = 800px ]]
+
+Nachfolgende Bilder zeigen das Webinterface in der Übersicht und in den spezifischen Druckereinstellungen. Sehr hilfreich empfinde ich die Möglichkeit, alle Parameter und auch das Mesh direkt über WLAN jederzeit ändern zu können. 
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_01.jpg | width = 800px ]]
 
@@ -67,3 +69,14 @@ Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/ESP3D_04.jpg | width = 800px ]]
 
 
+***
+
+## Schlusswort
+
+Diese Seite, sowie diverse Einbauanleitungen, häufig gestellte Fragen etc findet man auch im [**Wiki**](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki)
+
+***
+
+
+### Wenn dir gefällt, was ich mache, kannst du mir hier einen Kaffee spendieren*: [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/oliverkoester)
+<sub>*Es muss jetzt keine großzügige Spende sein. Ein paar Cent reichen um mir zu zeigen, wer überhaupt Interesse daran hat und wem die Weiterentwicklung wichtig ist. So bleibt die Motivation da und ich weiß einfach, dass ich nicht für die Tonne programmiere ;)<sub>
