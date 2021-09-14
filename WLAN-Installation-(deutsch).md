@@ -26,7 +26,7 @@ Dieser Abschnitt basiert auf dem großartigen Projekt [ESP3D](https://github.com
 
 - Optional: [Doppelseitiges Klebepad](https://s.click.aliexpress.com/e/_AXEBLI) um das Modul außen oder Innen an den Drucker zu kleben.
 
-(Die obigen Links sind affiliate-Links zu Aliexpress. Ihr könnte natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
+(Die obigen Links sind affiliate-Links zu Aliexpress. Ihr könnt natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
 
 ## Anschluss der Breakout-Platine
 
