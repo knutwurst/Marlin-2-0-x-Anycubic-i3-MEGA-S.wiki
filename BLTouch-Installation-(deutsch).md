@@ -2,15 +2,15 @@
 
 ## Was wir benötigen
 
-- [BL Touch Sensor*](https://s.click.aliexpress.com/e/_9x0HI6) (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
+- [BL Touch Sensor](https://s.click.aliexpress.com/e/_9x0HI6) (nach Möglichkeit ein originaler und kein China-Clone, da diese deutlich schlechter arbeiten und über die Zeit extreme Abweichungen aufweisen können, so dass das Bett bzw das Mesh hinterher "schief" hängt)
 
-- 1x [100cm Servo-Verlängerung*](https://s.click.aliexpress.com/e/_A3X8ci)
+- 1x [100cm Servo-Verlängerung](https://s.click.aliexpress.com/e/_A3X8ci)
 
-- 1x [50cm Servo-Verlängerung*](https://s.click.aliexpress.com/e/_A3X8ci)
+- 1x [50cm Servo-Verlängerung](https://s.click.aliexpress.com/e/_A3X8ci)
 
-- [Lötkolben*](https://s.click.aliexpress.com/e/_9hpVjk) (kauft euch nichts billiges bitte.)
+- [Lötkolben](https://s.click.aliexpress.com/e/_9hpVjk) (kauft euch nichts billiges bitte.)
 
-- [Lötzinn mit Flussmittel-Kern*](https://s.click.aliexpress.com/e/_Aoi7sI)
+- [Lötzinn mit Flussmittel-Kern](https://s.click.aliexpress.com/e/_Aoi7sI)
 
 - PC mit USB + Pronterface
 
@@ -18,7 +18,7 @@
 
 - Optional: [2x neue Lüfter*](https://s.click.aliexpress.com/e/_AYCmFg)
 
-(Die mit * markierten Links sind affiliate-Links zu Aliexpress. Ihr könnte natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
+(Die obigen Links sind affiliate-Links zu Aliexpress. Ihr könnt natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
 
 ## Einbau des Sensors
 
