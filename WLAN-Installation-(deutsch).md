@@ -1,6 +1,6 @@
 # Installation und Konfiguration eine ESP8266 WLAN Moduls
 
-Dieser Abschnitt basiert auf dem großartigen Projekt von 
+Dieser Abschnitt basiert auf dem großartigen Projekt von [luc-github](https://github.com/luc-github/ESP3D). 
 
 ## Was wir benötigen
 
