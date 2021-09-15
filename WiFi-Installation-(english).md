@@ -1,1 +1,1 @@
-coming soon
+This Tutorial is currently only available in [german](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/WLAN-Installation-(deutsch))
