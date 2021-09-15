@@ -1,4 +1,4 @@
-# Installation und Konfiguration eine ESP8266 WLAN Moduls
+# Installation und Konfiguration eines ESP8266 WLAN Moduls
 
 Dieser Abschnitt basiert auf dem großartigen Projekt [ESP3D](https://github.com/luc-github/ESP3D) von [luc-github](https://github.com/luc-github/) und ermöglicht die relativ einfache Integration von einem ESP Wifi Modul in einen 3D Drucker. Im Normalfall muss man hierzu zwar den USB Port opfern, da man zum Anschluss ein serielles Interface benötigt, doch mit der passenden Firmware kann dies besonders bei Trigorilla Mainboards über ein zweites Hardware-Serial Interface realisiert werden. Außerdem ist man hier nicht auf die bisherige maximale USB-Serial Geschwindigkeit beschränkt, sondern kann das zweite Interface auch etwa doppelt so schnell betreiben, was sogar einen (langsamen) Dateitransfer über WLAN zur SD Karte ermöglicht.
 
