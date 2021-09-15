@@ -1,12 +1,14 @@
 ## Features:
 
+ * [Wifi Feature](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/WiFi-Installation-(english)) with Web Interface
  * 4-Point Leveling-Assistant "Easy Leveling"
  * Mesh bed calibration / Auto calibration with [BLTouch (Installation Manual)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(english))
+ * Z-Offset can be adjusted directly [in the Special Menu](https://www.youtube.com/watch?v=XNBlsdDNqvQ)
  * S-curve acceleration
  * "Linear Pressure Control v1.5" activated (can be configured with M900)
- * Baby stepping during the printing process
+ * Baby stepping during the printing process (only via USB or WIFI)
  * Bilinear Bed Leveling (BBL)
- * Manual editing of the measuring points
+ * Manual editing of the measuring points (only via USB or WIFI)
  * Full Support for all [Anycubic Touchscreens](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Types-of-Anycubic-Touchscreens)
  * Part cooling fan now runs at 100% instead of 70%
  * Pause & filament change function
