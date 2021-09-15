@@ -239,7 +239,7 @@ The following values must therefore be entered in order to use this and to place
 
 [[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bed_size_cura.jpg | width = 800px]]
 
-### resolution and deviation
+### Resolution and Deviation
 
 In order to achieve the best print result, which is possible with a 16 MHz Atmel microcontroller as it is built into the Trigorilla mainboard, the resolution and deviation in the slicer must be limited. The values ​​that the standard profile from Cura provides for the i3 Mega are not adapted to the computing power and can lead to stuttering and unsightly blobs in long curves. Prusa itself therefore specifies an even lower resolution for the Prusa i3, but the following values ​​have proven to be ideal.
 
