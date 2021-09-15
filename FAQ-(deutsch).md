@@ -79,3 +79,11 @@
 >Extrem kontraproduktiv sind auch diese fan ducts mit Axiallüftern. Axiallüfter können keinen Luftdruck aufbauen (das können nur Radiallüfter) und somit unterdrückt sich die Luft selbst. Darum kühlt ein Fanduct wesentlich schlechter als der originale Lüfter. Dadurch können TMC Treiber auch überhitzen und es kommt zu Layershifts. 
 
 >Dass der Layershift immer bei dem selben Layer auftritt liegt einfach daran, dass genau in diesem Moment das Bett in einem ungrünstigen Winkel und Zeitpunkt die Richtung ändern muss und genau hier zu viel Leistung von den Motoren abverlangt wird. 
+
+## Wenn ich das Autoleveling mit BLTouch ausführe hebt sich die Düse, bleibt dann aber stehen und es ertönt eine Melodie. In der Konsole erscheint "**STOP called because of BLTouch error - restart with M999**".
+
+>Dieser Fehler wird ausgelöst, wenn die Verdrahtung nicht korrekt ist. In den meisten Fällen wurde das schwarze oder weiße Kabel des Sensors nicht richtig angeschlossen oder vertauscht. In seltenen Fällen liegt ein Problem mit dem BLTouch Sensor vor, der defekt ist. Dieser Fehler hat aber nicht mit dem Z-Offset zu tun.
+
+## Wenn ich das Autoleveling mit BLTouch ausführe, wird er erste (oder mehrere) Messpunkt(e) angefahren, doch bevor das Autoleveling abgeschlossen ist, bleibt die Düse stehen und im Terminal erscheint die Meldung "**Error: BLTouch Probing Failed**.
+
+>Dies ist ein typischer Fehler wenn entweder das Bett sehr ungenau manuell gelevelt wurde, oder wenn der Z-Offset nicht stimmt. Ausgelöst wird diese Fehlermeldung durch eine zu starke Abweichung zwischen dem gemessenen Wert und Z=0. In dem Fall hilft es, erst einmal das Bett mit dem 4-Point-Easy-Leveling so zu leveln, dass die Düse das Bett an allen 4 Ecken leicht berührt. Wenn dann immer noch keine Messung stattfinden kann, muss der Z-Offset neu eingestellt werden, da dieser den Abstand zwischen Düse und dem Sensor angibt, wenn dieser auslöst.
