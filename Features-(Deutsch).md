@@ -1,12 +1,14 @@
 ## Funktionen
 
+ * [WLAN Funktion](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/WLAN-Installation-(deutsch)) mit Weboberfläche
  * 4-Punkt Leveling-Hilfe "Easy Leveling"
  * Mesh-Bed Kalibrierung / Autokalibrierung mit [BLTouch (Installations-Anleitung)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(deutsch))
+ * Z-Offset Änderung direkt [aus dem Special Menu](https://www.youtube.com/watch?v=XNBlsdDNqvQ)
  * S-Kurven Beschleunigung
  * "Linear Pressure Control v1.5" aktiviert (kann mit M900 konfiguriert werden)
- * Babystepping während des Druckvorgangs
+ * Babystepping während des Druckvorgangs (nur über USB oder WLAN)
  * Bilinear Bed Leveling (BBL)
- * Manuelles Editieren der Messpunkte
+ * Manuelles Editieren der Messpunkte (nur über USB oder WLAN)
  * Volle Unterstützung aller [Anycubic Touchscreens](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Types-of-Anycubic-Touchscreens)
  * Bauteilkühler läuft nun auf 100% statt maximal 70%
  * Pause & Filamentwechselfunktion
