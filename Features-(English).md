@@ -6,9 +6,9 @@
  * Z-Offset can be adjusted directly [in the Special Menu](https://www.youtube.com/watch?v=XNBlsdDNqvQ)
  * S-curve acceleration
  * "Linear Pressure Control v1.5" activated (can be configured with M900)
- * Baby stepping during the printing process (only via USB or WIFI)
+ * Baby stepping during the printing process (only via USB or WiFi)
  * Bilinear Bed Leveling (BBL)
- * Manual editing of the measuring points (only via USB or WIFI)
+ * Manual editing of the measuring points (only via USB or WiFi)
  * Full Support for all [Anycubic Touchscreens](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Types-of-Anycubic-Touchscreens)
  * Part cooling fan now runs at 100% instead of 70%
  * Pause & filament change function
