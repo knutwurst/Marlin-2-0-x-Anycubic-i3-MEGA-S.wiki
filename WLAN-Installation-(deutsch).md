@@ -10,7 +10,7 @@ Dieser Abschnitt basiert auf dem großartigen Projekt [ESP3D](https://github.com
 
 - [ESP3D-WebUI](https://github.com/luc-github/ESP3D-WEBUI/releases)
 
-- [ESP01 Modul und Breakout Platine](https://s.click.aliexpress.com/e/_AOI1W4). Das Breakoutboard auf das der ESP01 gesteckt wird, beinhaltet nicht nur einen LDO Spannungswandler von 5 auf 3,3 Volt, sondern auch einen Pegelwandler für RX unD TX. Also alles was wir wollen :)
+- [ESP01 Modul und Breakout Platine](https://s.click.aliexpress.com/e/_AOI1W4). Das Breakoutboard auf das der ESP01 gesteckt wird, beinhaltet nicht nur einen LDO Spannungswandler von 5 auf 3,3 Volt, sondern auch einen Pegelwandler für RX und TX. Also alles was wir wollen :)
 
 - [ESP01 USB Programmer](https://s.click.aliexpress.com/e/_9g6kNq)
 
