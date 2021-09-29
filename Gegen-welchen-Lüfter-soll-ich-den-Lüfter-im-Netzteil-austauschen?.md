@@ -1,4 +1,6 @@
-# Soll ich den Lüfter in meinem Netzteil tauschen?
+Die eigentliche Frage sollte lauten:
+
+# Soll ich den Lüfter in meinem Netzteil überhaupt tauschen?
 
 Viele wünschen sich ein leiseres Netzteil in ihrem Anycubic Drucker. Wenn man bei Thingiverse nach Alternativen sucht, findet man sehr schnell verschiedene Mods, die es erlauben durch eine gedruckte Abdeckung voller Waben einen 92 oder gar 120mm Lüfter zu verbauen, der dann langsamer drehen kann und dadurch leiser ist. 
 
@@ -45,9 +47,9 @@ Also auf die Frage, wie ein ideales Gehäuse aussieht:
 
 Also so, wie man es kauft. Das hat alles schon einen Sinn.
 
-
+## Gibt es eine günstigere Alternative?
 Meine Empfehlung, falls man unbedingt das alte Netzteil behalten will:
-Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weiter laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser hier mit 60 Millimetern](https://s.click.aliexpress.com/e/_9woms1) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
+Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weniger laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser hier mit 60 Millimetern](https://s.click.aliexpress.com/e/_9woms1) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
 
 
 Meinetwegen könnt ihr machen was ihr wollt. Aber bitte hört auf, anderen Neulingen so einen Mod zu empfehlen. 
