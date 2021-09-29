@@ -24,6 +24,8 @@ Inhalt (Deutsch):
 
 - [Fragestellung: Einbau externer MOSFETs](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Soll-ich-externe-MOSFETs-einbauen%3F)
 
+- [Fragestellung: Welcher Lüfter für das Netzteil?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F)
+
 - [Start- und Endcode für Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
 
 
