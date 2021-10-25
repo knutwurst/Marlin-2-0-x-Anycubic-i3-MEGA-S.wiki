@@ -25,7 +25,7 @@
 
 First you need a bracket for the sensor. It doesn't really matter where it is attached, it should just be as close as possible and as far away as necessary from the nozzle. I decided to fit it directly into the original hotend housing and used this bracket for this purpose:
 
-https://www.thingiverse.com/thing:2824005
+https://www.thingiverse.com/thing:5030218
 
 The offset of the sensor is X=**-2** Y=**-25** and Z=**0**. These values ​​are already set as a standard. For other BLTouch mounts like the X-Carriage the values ​​would be e.g. X=29 Y=-15 and Z=0. However, all of this can be adjusted later via GCODE.
 
