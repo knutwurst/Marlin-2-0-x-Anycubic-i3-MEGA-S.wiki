@@ -26,7 +26,7 @@
 
 Zuerst benötigt man eine Halterung für den Sensor. Wo man ihn anbringt ist eigentlich egal, er sollte nur so dicht wie möglich und so weit weg wie nötig an der Düse sein. Ich habe mich dafür entschieden, ihn direkt in das originale Hotend-Gehäuse einzubauen und dafür diese Halterung verwendet:
 
-https://www.thingiverse.com/thing:2824005
+https://www.thingiverse.com/thing:5030218
 
 Hierbei beträgt der Offset des Sensors X=**-2** Y=**-25** und Z=**0**. Diese Werte sind als Standard schon gesetzt. Für andere Halterungen wie den X-Carriage wären die Werte z.B. X=29 Y=-15 und Z=0. All dies lässt sich aber im späteren Verlauf noch per GCODE anpassen.
 
