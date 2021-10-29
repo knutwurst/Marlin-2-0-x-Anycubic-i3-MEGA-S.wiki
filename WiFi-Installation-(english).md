@@ -102,9 +102,3 @@ The following images show the web interface in an overview and in the specific p
 ## Closing words
 
 This page, as well as various installation instructions, frequently asked questions etc can also be found in the [**Wiki**](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki )
-
-***
-
-
-### If you like what I do you can buy me a coffee*: [![Donate](https://img.shields.io/badge/Donate-PayPal-green.svg)](https://paypal.me/oliverkoester)
-<sub>*It doesn't have to be a generous donation. A few cents are enough to show me who is interested in further development. So the motivation stays and I just know that I am not programming for the bin ;)<sub>
