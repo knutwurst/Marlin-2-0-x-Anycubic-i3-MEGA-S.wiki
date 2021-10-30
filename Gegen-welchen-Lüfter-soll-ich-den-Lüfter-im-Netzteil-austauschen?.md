@@ -25,7 +25,7 @@ Das ist völlig hypothetisch und selbst ich denke nicht, dass man das einfach so
 Und dann sehe ich Youtube-Videos in denen einige Menschen völlig unbedarft an Netzteilen schrauben, Metall durch Plastik tauschen, schnelle Lüfter mit Durchsatz durch SuperSilent PC Lüfter, die nur mal in der Luft rühren und behaupten dann, dass man hier "professionell modded".
 Bullshit. Man baut sich eine lebensgefährliche Fehlerquelle in seinen Drucker. 
 
-Und hey, man modifiziert mit einem 20-Euro-Lüfter ein 15-Euro-Netzteil, statt sich für [40 Euro ein Markennetzteil](https://s.click.aliexpress.com/e/_A5XVjb) zu kaufen, welches einen temperaturgeregelten Lüfter hat und sowieso leise ist?
+Und hey, man modifiziert mit einem 20-Euro-Lüfter ein 15-Euro-Netzteil, statt sich für [40 Euro ein Markennetzteil von Meanwell](https://s.click.aliexpress.com/e/_A5XVjb) zu kaufen, welches einen temperaturgeregelten Lüfter hat und sowieso leise ist?
 
 Ich fasse es nicht. 
 
@@ -49,7 +49,7 @@ Also so, wie man es kauft. Das hat alles schon einen Sinn.
 
 ## Gibt es eine günstigere Alternative?
 Meine Empfehlung, falls man unbedingt das alte Netzteil behalten will:
-Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weniger laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser hier mit 60 Millimetern](https://s.click.aliexpress.com/e/_9woms1) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
+Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weniger laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser Sunon MagLev hier mit 60 Millimetern](https://s.click.aliexpress.com/e/_9woms1) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
 
 
 Meinetwegen könnt ihr machen was ihr wollt. Aber bitte hört auf, anderen Neulingen so einen Mod zu empfehlen. 
