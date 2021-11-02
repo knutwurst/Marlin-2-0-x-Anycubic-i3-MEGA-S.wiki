@@ -26,6 +26,9 @@ The following are currently supported (as of July 2021):
 - **Mega Pro** (Mega S with laser and BMG extruder)
 - **Chiron** (first generation with Anycubic 1.0 display)
 - **Chiron** (second generation with Anycubic 0.0.2 display)
+- **4MAX** (Metal version with 210x210x300mm build volume)
+- **4MAX Pro** (first generation made out of plastic with 270x210x190mm build volume)
+- **4MAX Pro v2** (second generation of the 4MAX Pro with BMG direct extruder)
 
 With every printer it is possible to operate it in its original state, or [replace all stepper motor drivers with TMC22xx](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Swap-stepper-motor-driver-for-TMC2xxx). In addition, [Autoleveling sensors such as the BLTouch](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(english)) retrofit. Since version 1.3.0 it is also possible to additionally integrate a [Wifi module](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/WiFi-Installation-(english)) and thus to control the printer completely via a web interface.
 
