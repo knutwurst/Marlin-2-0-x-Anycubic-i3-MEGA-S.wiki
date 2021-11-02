@@ -16,7 +16,7 @@
 ## 1. Identification of the printer
 This firmware works on many Anycubic brand 3D printers, in which a "Trigorilla" mainboard with an Atmega2560 was installed.
 
-The following are currently supported (as of July 2021):
+The following are currently supported (as of November 2021):
 - **i3 Mega** (first generation with only one Z limit switch)
 - **i3 Mega** (second generation with two Z limit switches)
 - **Mega S** (first generation with Anycubic 1.0 display)
