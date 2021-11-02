@@ -19,17 +19,52 @@ Diese Firmware arbeitet auf vielen 3D Druckern der Marke Anycubic, in welchen ei
 
 Unterstützt werden aktuell (Stand November 2021):
 - **i3 Mega** (erste Generation mit nur einem Z-Endschalter)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaM.jpg | width = 200px ]]
+
 - **i3 Mega** (zweite Generation mit zwei Z-Endschaltern)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaM.jpg | width = 200px ]]
+
 - **Mega S** (erste Generation mit Anycubic 1.0 Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaS.jpg | width = 200px ]]
+
 - **Mega S** (zweite Generation mit Anycubic 0.0.2 Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaS2.jpg | width = 200px ]]
+
 - **Mega X** (erste Generation mit DWIN/DGUS II Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaX.jpg | width = 200px ]]
+
 - **Mega X** (zweite Generation mit Anycubic 0.0.2 Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaX.jpg | width = 200px ]]
+
 - **Mega Pro** (Quasi ein Mega S mit Laser und BMG Extruder)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaPro.jpg | width = 200px ]]
+
 - **Chiron** (erste Generation mit Anycubic 1.0 Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/Chiron1.jpg | width = 200px ]]
+
 - **Chiron** (zweite Generation mit Anycubic 0.0.2 Display)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/Chiron2.jpg | width = 200px ]]
+
 - **4MAX** (kurzzeitig verfügbare Version aus Metall mit 210x210x300mm Bauvolumen)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAX.jpg | width = 200px ]]
+
 - **4MAX Pro** (erste Generation aus Plastik mit 270x210x190mm Bauvolumen)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAXPro.jpg | width = 200px ]]
+
 - **4MAX Pro v2** (zweite Generation des 4MAX mit BMG Direktextruder)
+
+[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAXPro.jpg | width = 200px ]]
 
 Bei jedem Drucker ist es möglich, diesen im Originalzustand zu betreiben, oder [alle Schrittmotortreiber gegen TMC22xx auszutauschen](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Schrittmotortreiber-gegen-TMC2xxx-tauschen). Außerdem lassen sich bei allen Druckern der MEGA Serie recht einfach [Autoleveling-Sensoren wie den BLTouch](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/BLTouch-Installation-(deutsch)) nachrüsten. Ebenso ist es seit Version 1.3.0 möglich, zusätzlich ein [WLAN-Modul zu integrieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/WLAN-Installation-(deutsch)) und so den Drucker komplett über ein Webinterface zu steuern. 
 
