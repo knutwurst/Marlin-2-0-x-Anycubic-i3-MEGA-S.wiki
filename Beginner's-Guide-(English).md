@@ -130,10 +130,10 @@ This section is basically only relevant if you have installed a BLTouch or compa
 The first version of the Trigorilla mainboard was installed until mid-2019. It can be recognized by the Trigorilla logo without a version number and by the small blue terminals for the power supply.
 
 Pin assignment of the servo port:
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_1_0](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_1_0.jpg)
 
@@ -142,10 +142,10 @@ Pin assignment of the servo port:
 The second version of the Trigorilla mainboard was installed until the end of 2019. It can be recognized by the Trigorilla logo with the version number 1.1 and the small blue terminals for the power supply. **This is (as far as I know) the only mainboard version with a different pin assignment of the servo connection!**
 
 Pin assignment of the servo port:
-- SERVO0_PIN 5
-- SERVO1_PIN 4
-- SERVO2_PIN 11
-- SERVO3_PIN 6
+- `SERVO0_PIN 5`
+- `SERVO1_PIN 4`
+- `SERVO2_PIN 11`
+- `SERVO3_PIN 6`
 
 ![trigorilla_1_1](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_1_1.jpg)
 
@@ -154,10 +154,10 @@ Pin assignment of the servo port:
 The third version of the Trigorilla mainboard was installed until mid-2020. It can be recognized by the missing logo and the version number 0.0.2 and by the large green terminals for the power supply. Here the pin assignment for the servo connection was set back to the original one, so that this board behaves like a Trigorilla 1.0.
 
 Pin assignment of the servo port:
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_002](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_002.jpg)
 
@@ -167,10 +167,10 @@ Pin assignment of the servo port:
 The third version of the Trigorilla mainboard is still used today. It can be recognized by the new Trigorilla + logo and version number 0.0.3 and by the large green terminals for the power supply. In addition, the display hub circuit board is integrated into the board so that the display and the SD card reader can be connected directly with a ribbon cable. The pin assignment for the servo connection has not changed again, so that this board also behaves like a Trigorilla 1.0.
 
 Pin assignment of the servo port:
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_003](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_003.jpg)
 
