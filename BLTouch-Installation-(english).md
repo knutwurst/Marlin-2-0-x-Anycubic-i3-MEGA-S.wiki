@@ -30,7 +30,7 @@ https://www.thingiverse.com/thing:5030218
 The offset of the sensor is X=**-2** Y=**-25** and Z=**0**. These values ​​are already set as a standard. For other BLTouch mounts like the X-Carriage the values ​​would be e.g. X=29 Y=-15 and Z=0. However, all of this can be adjusted later via GCODE.
 
 
-### Wiring
+### Wiring for MEGA M/S/X
 
 The wiring is comparatively simple, since the i3 Mega (M/S/X) already has an unused sensor pin. Since ground can also be tapped, you only need two soldering points on the small hotend board. Here you can simply solder the supplied 2-pin header.
 
@@ -44,6 +44,12 @@ The following diagram comes *not* from me, but from a user in some forum. unfort
 The user [will-stevenson](https://github.com/will-stevenson) drew my attention to the fact that you can use the G1-G2-G3 pins instead of the 2-pin header if you have H3 and H4 bridges (see: https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/12). This gives you a cleaner solution that doesn't look so tinkered. To do this, you have to swap the 2-pin connector on the BLTouch sensor for a 3-pin.
 
 ![BLTouch wiring](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_wiring_alt.jpg)
+
+### MEGA Pro wiring
+
+The user [Stefan Kalscheuer](https://github.com/stklcode) draws my attention in [this ticket](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/210) to the fact that the wiring of the MEGA Pro is different and he has documented two solutions to elegantly connect the BL Touch Sensor to the MEGA Pro. The free "X-Stop" connection can be used if you either change the two lines **A5** and **B5** in the upper green connector, or change the `Z_MIN_PROBE_PIN` (2) to the` X_STOP_PIN` (3) in the source code.
+
+![BLTouch wiring](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_wiring_alt2.jpg)
 
 
 One of the servo extensions is led out past the top of the board. So that nothing gets stuck. There is enough space in front of the connector for the cable. The circuit board can then be screwed tight:
