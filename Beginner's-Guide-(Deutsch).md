@@ -130,10 +130,10 @@ Dieser Abschnitt ist im Grunde nur relevant, wenn man einen BLTouch, oder vergle
 Die erste Version des Trigorilla Mainboards wurde bis Mitte 2019 verbaut. Erkennbar ist es am Trigorilla-Logo ohne Versionsnummer und an den blauen kleinen Klemmen für die Stromversorgung.
 
 Pinbelegung des Servo Ports: 
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_1_0](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_1_0.jpg)
 
@@ -142,10 +142,10 @@ Pinbelegung des Servo Ports:
 Die zweite Version des Trigorilla Mainboards wurde bis Ende 2019 verbaut. Erkennbar ist es am Trigorilla-Logo mit der Versionsnummer 1.1 und an den blauen kleinen Klemmen für die Stromversorgung. **Dies ist (soweit mir bekannt ist) die einzige Mainboard-Version mit einer anderen Pinbelegung des Servo-Anschlusses!**
 
 Pinbelegung des Servo Ports: 
-- SERVO0_PIN 5
-- SERVO1_PIN 4
-- SERVO2_PIN 11
-- SERVO3_PIN 6
+- `SERVO0_PIN 5`
+- `SERVO1_PIN 4`
+- `SERVO2_PIN 11`
+- `SERVO3_PIN 6`
 
 ![trigorilla_1_1](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_1_1.jpg)
 
@@ -154,10 +154,10 @@ Pinbelegung des Servo Ports:
 Die dritte Version des Trigorilla Mainboards wurde bis Mitte 2020 verbaut. Erkennbar ist es am fehlenden Logo und der Versionsnummer 0.0.2 und an den grünen großen Klemmen für die Stromversorgung. Hier wurde die Pinbelegung für den Servo-Anschluss wieder auf die Ursprüngliche gelegt, so dass dieses Board sich wie ein Trigorilla 1.0 verhält. 
 
 Pinbelegung des Servo Ports: 
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_002](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_002.jpg)
 
@@ -167,10 +167,10 @@ Pinbelegung des Servo Ports:
 Die dritte Version des Trigorilla Mainboards wird bis heute verbaut. Erkennbar ist es am neuen Trigorilla+ Logo und der Versionsnummer 0.0.3 und an den grünen großen Klemmen für die Stromversorgung. Außerdem ist die Display-Hub Platine in das Board integriert, so dass das Display und der SD Kartenleser mit einem Flachbandkabel direkt angeschlossen werden können. Die Pinbelegung für den Servo-Anschluss hat sich wieder nicht geändert, so dass auch dieses Board sich wie ein Trigorilla 1.0 verhält.
 
 Pinbelegung des Servo Ports: 
-- SERVO0_PIN 7
-- SERVO1_PIN 6
-- SERVO2_PIN 5
-- SERVO3_PIN 4
+- `SERVO0_PIN 7`
+- `SERVO1_PIN 6`
+- `SERVO2_PIN 5`
+- `SERVO3_PIN 4`
 
 ![trigorilla_003](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/trigorilla_003.jpg)
 
