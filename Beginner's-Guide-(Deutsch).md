@@ -42,7 +42,7 @@ Unterstützt werden aktuell (Stand November 2021):
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaX.jpg | width = 200px ]]
 
-- **Mega Pro** (Quasi ein Mega S mit Laser und BMG Extruder)
+- **Mega Pro** (Quasi ein Mega S mit Laser und BMG Extruder. Als Display kommt immer das Anycubic 0.0.2 zum Einsatz)
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaPro.jpg | width = 200px ]]
 
@@ -62,7 +62,7 @@ Unterstützt werden aktuell (Stand November 2021):
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAXPro.jpg | width = 200px ]]
 
-- **4MAX Pro v2** (zweite Generation des 4MAX mit BMG Direktextruder)
+- **4MAX Pro v2** (zweite Generation des 4MAX mit BMG Direktextruder und Anycubic 0.0.2 Display)
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAXPro.jpg | width = 200px ]]
 
