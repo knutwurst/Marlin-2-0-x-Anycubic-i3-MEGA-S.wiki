@@ -6,7 +6,7 @@ Inhalt (Deutsch):
 
 - [Häufig gestellte Fragen (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(deutsch))
 
-- [Download: Quellcode/Hex](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S)
+- [Download: Quellcode/Hex](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
 
 - [Anleitung: Größe des Druckbetts für die Firmware anpassen](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
 
@@ -41,7 +41,7 @@ Contents (English):
 
 - [Frequently asked questions (FAQ)](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/FAQ-(english))
 
-- [Download: Sourcecode/Hex](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S)
+- [Download: Sourcecode/Hex](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/releases)
 
 - [Instructions: Adjust the size of the print bed for the firmware](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
 
