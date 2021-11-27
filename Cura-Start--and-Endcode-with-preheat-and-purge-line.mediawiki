@@ -6,8 +6,8 @@ For more information about every single Line, please visit https://marlinfw.org/
  G90                                        ; absolute positioning
  M82                                        ; set extruder to absolute mode
  M107                                       ; start with the fan off
- M190 S{material_bed_temperature}           ; preheat and wait for bed
- M109 S{material_print_temperature}         ; preheat and wait for hotend
+ M190 S{material_bed_temperature_layer_0}   ; preheat and wait for bed
+ M109 S{material_print_temperature_layer_0} ; preheat and wait for hotend
  M300 S1000 P500                            ; BEEP heating done
  G28 X0 Y10 Z0                              ; move X/Y to min endstops
  M420 S1                                    ; Enable leveling
