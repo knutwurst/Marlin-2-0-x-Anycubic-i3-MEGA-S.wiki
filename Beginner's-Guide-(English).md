@@ -41,7 +41,7 @@ The following are currently supported (as of November 2021):
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaX.jpg | width = 200px ]]
 
-- **Mega Pro** (Mega S with laser and BMG extruder. The Anycubic 0.0.2 display is always used)
+- **Mega Pro** (Mega S with laser, BMG extruder and TMC drivers on X and Y. The Anycubic 0.0.2 display is always used)
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/MegaPro.jpg | width = 200px ]]
 
