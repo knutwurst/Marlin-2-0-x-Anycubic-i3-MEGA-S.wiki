@@ -16,7 +16,7 @@
 
 - Etwas Zeit
 
-- Optional: [2x neue Lüfter*](https://s.click.aliexpress.com/e/_AYCmFg)
+- Optional: [2x neue Lüfter](https://s.click.aliexpress.com/e/_AYCmFg)
 
 (Die obigen Links sind affiliate-Links zu Aliexpress. Ihr könnt natürlich auch woanders kaufen. Mir ist das nicht wichtig. Aber ihr zahlt ja nicht drauf, wenn ihr die Links benutzt und unterstützt damit dieses Projekt etwas. Danke :) )
 
