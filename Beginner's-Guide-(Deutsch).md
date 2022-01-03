@@ -54,10 +54,6 @@ Unterstützt werden aktuell (Stand November 2021):
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/Chiron2.jpg | width = 200px ]]
 
-- **4MAX** (kurzzeitig verfügbare Version aus Metall mit 210x210x300mm Bauvolumen)
-
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAX.jpg | width = 200px ]]
-
 - **4MAX Pro** (erste Generation aus Plastik mit 270x210x190mm Bauvolumen)
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAXPro.jpg | width = 200px ]]
