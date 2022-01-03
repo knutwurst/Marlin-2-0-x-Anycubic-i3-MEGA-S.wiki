@@ -51,10 +51,6 @@ The following are currently supported (as of November 2021):
 
 - **Chiron** (second generation with Anycubic 0.0.2 display)
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/Chiron2.jpg | width = 200px ]]
-
-- **4MAX** (Metal version with 210x210x300mm build volume)
-
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/4MAX.jpg | width = 200px ]]
 
 - **4MAX Pro** (first generation made out of plastic with 270x210x190mm build volume)
