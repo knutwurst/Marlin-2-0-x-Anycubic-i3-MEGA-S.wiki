@@ -1,5 +1,9 @@
 # Häufig gestellte Fragen (FAQ):
 
+## Ich habe einen Anycubic Mega Pro gekauft und der wird schon mit "TMC2208 Silent Stepper Driver" beworben. Also muss ich ja die _TMC Version deiner Firmware nehmen, oder?
+
+> Nein! Anycubic hat dem Drucker nur auf X und Y TMC2100/2208 (Klon/Nachbau) Treiber spendiert, die erstens nur im Legacy-Modus (A4988) laufen und zudem eben auch nur 2 von 5 sind. Du nimmst also die ganz normale "Stock" Firmware für deinen Drucker, ohne die _TMC Kennung. Diese ist nur dafür gedacht, wenn du ALLE Treiber gegen TMC22xx ausgetauscht hast.
+
 ## Mein Drucker bleibt stehen/hängt sich auf. Er zeigt keine Fehlermeldung an. Was soll ich machen?
 
 >Verbinde einen PC über USB und starte [Pronterface](http://www.pronterface.com) oder Octoprint. Starte einen Druck und schaue dir die Konsolenausgabe an. Die Fehlermeldung wird hier angezeigt. Es lohnt sich nicht, auf Fehlersuche zu gehen, ohne sich die Meldung in der Konsole anzuschauen. Daher sollte das immer der erste Schritt sein, wenn ein Fehler auftritt.
