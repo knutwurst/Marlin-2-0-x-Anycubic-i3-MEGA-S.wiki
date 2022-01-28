@@ -14,6 +14,14 @@
 >
 >This also applies to all other layer heights that cannot be divided by 0.04.
 
+## Which external MOSFET should I install? And do I need one for the heatbed or also for the hotend?
+
+> There is a detailed answer -> [click here](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Should-I-install-external-MOSFETs%3F)
+
+## After I'm done with the "tuning", I also want to build a Noctua fan in my power supply. Thingiverse has various case covers that I can print. Which one should I take?
+
+> I also wrote something about this -> [click here](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F) (currenty only in german)
+
 ## My printer freezes/hangs. It does not display an error message. What should I do?
 
 >Connect a PC via USB and start [Pronterface](http://www.pronterface.com) or Octoprint. Start a print and look at the console output. The error message is displayed here. There is no point in troubleshooting without looking at the message in the console. Therefore, this should always be the first step when an error occurs.
