@@ -14,6 +14,13 @@
 >
 >Das trifft auch auf alle anderen Layerhöhen zu, die sich nicht durch 0,04 teilen lassen.
 
+## Welchen externen MOSFET soll ich einbauen? Und brauche ich einen für das Heizbett oder auch für das Hotend?
+
+>Dazu gibt es eine ausführliche Antwort -> [hier klicken](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Soll-ich-externe-MOSFETs-einbauen%3F)
+
+## Nachdem ich mit dem "Tuning" fertig bin, möchte ich auch noch einen Noctua Lüfter in mein Netzteil bauen. Bei Thingiverse gibt es verschiedene Gehäuseabdeckungen, die ich drucken kann. Welche soll ich nehmen?
+
+>Auch hierzu habe ich etwas geschrieben -> [hier klicken](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F)
 
 
 ## Mein Drucker bleibt stehen/hängt sich auf. Er zeigt keine Fehlermeldung an. Was soll ich machen?
