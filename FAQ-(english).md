@@ -20,7 +20,7 @@
 
 ## After I'm done with the "tuning", I also want to build a Noctua fan in my power supply. Thingiverse has various case covers that I can print. Which one should I take?
 
-> I also wrote something about this -> [click here](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F) (currenty only in german)
+> I also wrote something about this -> [click here](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Which-fan-should-I-replace-the-fan-in-the-power-supply-with%3F)
 
 ## My printer freezes/hangs. It does not display an error message. What should I do?
 
