@@ -60,6 +60,8 @@ Contents (English):
 
 - [Question: Installation of external MOSFETs](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Should-I-install-external-MOSFETs%3F)
 
+- [Question: Which Fan should I use for the Power Supply?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Which-fan-should-I-replace-the-fan-in-the-power-supply-with%3F)
+
 - [Start and end code for Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
 
 
