@@ -6,10 +6,10 @@
 * [1. Vorwort](#1-vorwort)
 * [2. Installation von PlatformIO](#2-installation-von-platformio)
 * [3. Herunterladen des Firmware-Quellcodes](#3-herunterladen-des-firmware-quellcodes)
-* [4. Öffnen des Quellcodes in Visual Studio Code / PlatformIO](#4-%C3%96ffnen-des-quellcodes-in-visual-studio-code--platformio)
+* [4. Öffnen des Quellcodes in Visual Studio Code / PlatformIO]()
 * [5. Das erste mal kompilieren](#5-das-erste-mal-kompilieren)
 * [6. Firmware auf dem Drucker installieren](#6-firmware-auf-dem-drucker-installieren)
-* [7. Eigene Änderungen vornehmen und Firmware anpassen](7-%C3%84nderungen-vornehmen)
+* [7. Eigene Änderungen vornehmen und Firmware anpassen]()
 
 ## 1. Vorwort
 
