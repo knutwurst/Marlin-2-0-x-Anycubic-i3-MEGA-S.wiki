@@ -7,6 +7,7 @@
 * [5. Das erste mal kompilieren](#5-das-erste-mal-kompilieren)
 * [6. Firmware auf dem Drucker installieren](#6-firmware-auf-dem-drucker-installieren)
 * [7. Beispiel: Eigene Änderungen vornehmen und Firmware anpassen](#7-beispiel)
+* [8. Beispiel 2: Buildflags / BMG Extruder](#8-beispiel-fortsetzung-buildflags)
 
 ## 1. Vorwort
 
