@@ -34,7 +34,7 @@ Wer will, kann hier auch gleich das Sprachpaket seiner Wahl installieren (z.B. D
 
 [[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/platformio_01_install.jpg | width = 800px ]]
 
-Nach der Installation sollte der blaue Button auf "uninstall wechseln" und links in der Leiste mit den Symbolen ein neues auftauchen, welches wie ein Alien aussieht.
+Nach der Installation sollte der blaue Button auf "uninstall" wechseln und links in der Leiste mit den Symbolen ein neues auftauchen, welches wie ein Alien aussieht.
 
 Die Installation ist damit abgeschlossen. Eventuell tauchen unten rechts noch Meldungen über Updates von Komponenten auf. Diese kann man bestätigen und dann einmal die gesamte IDE neustarten.
 
