@@ -18,7 +18,7 @@ Inhalt (Deutsch):
 
 - [Anleitung: Reparatur im Fehlerfall](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/TMC2xxx-Problembehandlung-und-Mainboard-Reparaturanleitung)
 
-- [Anleitung: Firmware selbst kompilieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Howto:-Compile-Firmware-with-PlatformIO)
+- [Anleitung: Firmware selbst kompilieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Howto:-Firmware-mit-PlatformIO-selbst-kompilieren) (NEU!)
 
 - [Anleitung: Linear Advance konfigurieren](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/How-to-configure-Linear-Advance)
 
