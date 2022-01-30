@@ -9,7 +9,7 @@
 * [4. Öffnen des Quellcodes in Visual Studio Code / PlatformIO](#4-Öffnen-des-quellcodes-in-visual-studio-code--platformio)
 * [5. Das erste mal kompilieren](#5-das-erste-mal-kompilieren)
 * [6. Firmware auf dem Drucker installieren](#6-firmware-auf-dem-drucker-installieren)
-* [7. Eigene Änderungen vornehmen und Firmware anpassen](#7-Änderungen-vornehmen)
+* [7. Eigene Änderungen vornehmen und Firmware anpassen](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Firmware-selbst-ändern-und-kompilieren#7-Änderungen-vornehmen)
 
 ## 1. Vorwort
 
