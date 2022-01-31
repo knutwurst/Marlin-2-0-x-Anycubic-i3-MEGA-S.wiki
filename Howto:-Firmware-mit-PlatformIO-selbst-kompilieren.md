@@ -6,7 +6,7 @@
 * [4. Öffnen des Quellcodes in Visual Studio Code / PlatformIO](#4-quellcode-in-visual-studio-code--platformio-laden)
 * [5. Das erste mal kompilieren](#5-das-erste-mal-kompilieren)
 * [6. Firmware auf dem Drucker installieren](#6-firmware-auf-dem-drucker-installieren)
-* [7. Beispiel: Eigene Änderungen vornehmen und Firmware anpassen](#7-beispiel)
+* [7. Beispiel 1: Änderung des BLTouch Pins von 2 auf 21](#7-beispiel)
 * [8. Beispiel 2: Buildflags / BMG Extruder](#8-beispiel-fortsetzung-buildflags)
 
 ## 1. Vorwort
