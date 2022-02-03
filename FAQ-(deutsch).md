@@ -105,7 +105,9 @@
 
 ## Wenn ich den Druck über OctoPrint starten will, bricht dies mit dem Fehler _The firmware of your printer has reported an error._ ab. In der Konsole erscheint "**Failed to enable Bed Leveling**".
 
-> Dieser Fehler tritt immer dann auf, wenn _versucht_ wird, das Mesh-Bed-Leveling zu aktivieren, jedoch kein valides Mesh in der Firmware hinterlegt ist. Die Aktivierung erfolgt zwar mit `M420 S1` im Startcode, doch dies setzt voraus, dass vorher auch das Mesh-Bed-Leveling ausgeführt wurde. Kontrollieren kann man dies ganz einfach, indem man in der Konsole `M503` eingibt und nach mehreren G29 befehlen Ausschau hält. Mit `G29 S0` kann man sich das aktuelle Mesh ausgeben lassen.
+>Dieser Fehler tritt immer dann auf, wenn _versucht_ wird, das Mesh-Bed-Leveling zu aktivieren, jedoch kein valides Mesh in der Firmware hinterlegt ist. Die Aktivierung erfolgt zwar mit `M420 S1` im Startcode, doch dies setzt voraus, dass vorher auch das Mesh-Bed-Leveling ausgeführt wurde. Kontrollieren kann man dies ganz einfach, indem man in der Konsole `M503` eingibt und nach mehreren G29 befehlen Ausschau hält. Mit `G29 S0` kann man sich das aktuelle Mesh ausgeben lassen.
+>
+>Alternativ kann man auch die Zeile `M420 S1` aus dem Startcode löschen, sodass das Mesh-Leveling deaktiviert wird. Dann findet aber auch kein Ausgleich von Unebenheiten des Bettes statt.
 
 ## Wenn ich das Autoleveling mit BLTouch ausführe hebt sich die Düse, bleibt dann aber stehen und es ertönt eine Melodie. In der Konsole erscheint "**STOP called because of BLTouch error - restart with M999**".
 
