@@ -75,6 +75,15 @@
 
 >Nein, lade dir einfach die korrekte Version herunter. Trotzdem solltest du die Steps noch kalibrieren.
 
+## Wenn ich den Druck starten will erscheint in der Konsole: "**Failed to enable Bed Leveling**".
+
+>Dieser Fehler tritt immer dann auf, wenn _versucht_ wird, das Mesh-Bed-Leveling zu aktivieren, jedoch kein valides Mesh in der Firmware hinterlegt ist. Die Aktivierung erfolgt zwar mit `M420 S1` im Startcode, doch dies setzt voraus, dass vorher auch das Mesh-Bed-Leveling ausgeführt wurde. Kontrollieren kann man dies ganz einfach, indem man in der Konsole `M503` eingibt und nach mehreren G29 befehlen Ausschau hält. Mit `G29 S0` kann man sich das aktuelle Mesh ausgeben lassen.
+>
+>Alternativ kann man auch die Zeile `M420 S1` aus dem Startcode löschen, sodass das Mesh-Leveling deaktiviert wird. Dann findet aber auch kein Ausgleich von Unebenheiten des Bettes statt.
+>
+>OctoPrint meldet hierbei übrigens gern "_The firmware of your printer has reported an error._" und bricht den Druck direkt ab.
+
+
 ## Das Mesh-Leveling scheint keine Wirkung zu haben oder die Düse kratzt ins Heizbett
 
 >Du musst in deinen Startcode noch eintragen, dass das Mesh geladen und aktiviert werden soll. Dies tust du, indem du die Zeile **M420 S1** nach dem **G28** in deinem Startcode im Slicer einträgst.
@@ -102,12 +111,6 @@
 >Extrem kontraproduktiv sind auch diese fan ducts mit Axiallüftern. Axiallüfter können keinen Luftdruck aufbauen (das können nur Radiallüfter) und somit unterdrückt sich die Luft selbst. Darum kühlt ein Fanduct wesentlich schlechter als der originale Lüfter. Dadurch können TMC Treiber auch überhitzen und es kommt zu Layershifts.
 >
 >Dass der Layershift immer bei dem selben Layer auftritt liegt einfach daran, dass genau in diesem Moment das Bett in einem ungrünstigen Winkel und Zeitpunkt die Richtung ändern muss und genau hier zu viel Leistung von den Motoren abverlangt wird. 
-
-## Wenn ich den Druck über OctoPrint starten will, bricht dies mit dem Fehler _The firmware of your printer has reported an error._ ab. In der Konsole erscheint "**Failed to enable Bed Leveling**".
-
->Dieser Fehler tritt immer dann auf, wenn _versucht_ wird, das Mesh-Bed-Leveling zu aktivieren, jedoch kein valides Mesh in der Firmware hinterlegt ist. Die Aktivierung erfolgt zwar mit `M420 S1` im Startcode, doch dies setzt voraus, dass vorher auch das Mesh-Bed-Leveling ausgeführt wurde. Kontrollieren kann man dies ganz einfach, indem man in der Konsole `M503` eingibt und nach mehreren G29 befehlen Ausschau hält. Mit `G29 S0` kann man sich das aktuelle Mesh ausgeben lassen.
->
->Alternativ kann man auch die Zeile `M420 S1` aus dem Startcode löschen, sodass das Mesh-Leveling deaktiviert wird. Dann findet aber auch kein Ausgleich von Unebenheiten des Bettes statt.
 
 ## Wenn ich das Autoleveling mit BLTouch ausführe hebt sich die Düse, bleibt dann aber stehen und es ertönt eine Melodie. In der Konsole erscheint "**STOP called because of BLTouch error - restart with M999**".
 
