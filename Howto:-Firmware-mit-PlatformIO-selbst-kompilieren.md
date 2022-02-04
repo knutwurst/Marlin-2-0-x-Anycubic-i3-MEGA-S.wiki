@@ -11,7 +11,7 @@
 
 ## 1. Vorwort
 
-Um diese _Hybrid-Firmware_ selbst zu kompilieren, also den Quellcode in Maschinencode für den Drucker zu übersetzen, ist es leider nicht mehr so ohne weiteres möglich, die simple Arduino IDE zu verwenden. Da mit dem vorliegenden Quellcode nicht nur eine einzelne Firmware gebaut wird, sondern über die Möglichkeit von [Profilen](https://docs.platformio.org/en/latest/projectconf/index.html) jede einzelne Konfiguration erstellt werden kann, ohne dafür jeweils eigenen Quellcode vorzuhalten.
+Um diese _Hybrid-Firmware_ selbst zu kompilieren, also den Quellcode in Maschinencode für den Drucker zu übersetzen, ist es leider nicht mehr so ohne weiteres möglich, die simple Arduino IDE zu verwenden. Mit dem vorliegenden Quellcode wird nämlich nicht nur eine einzelne Firmware für genau einen Drucker gebaut, sondern unter Verwendung von [Profilen](https://docs.platformio.org/en/latest/projectconf/index.html) jeweils eine eigene Umgebung erzeugt, in der sich der Quellcode an den jeweiligen Drucker anpasst.
 
 Das hat den Vorteil, dass man nur eine Code-Basis pflegen muss und sich alle Änderungen (die nicht Drucker-spezifisch sind) direkt auf alle anderen Drucker auswirken. Möchte man z.B. grundsätzlich die Maximaltemperatur des Hotends ändern, so kann man dies _gobal_ tun, ohne es für jeden Drucker und jede Firmware einzeln anpassen zu müssen. Man ändert einfach die Temperatur im Quellcode und kompiliert dann einfach alle gewünschten Druckerkonfigurationen.
 
