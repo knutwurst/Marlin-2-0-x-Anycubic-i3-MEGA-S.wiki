@@ -79,7 +79,7 @@
 
 >Dieser Fehler tritt immer dann auf, wenn _versucht_ wird, das Mesh-Bed-Leveling zu aktivieren, jedoch kein valides Mesh in der Firmware hinterlegt ist. Die Aktivierung erfolgt zwar mit `M420 S1` im Startcode, doch dies setzt voraus, dass vorher auch das Mesh-Bed-Leveling ausgeführt wurde. Kontrollieren kann man dies ganz einfach, indem man in der Konsole `M503` eingibt und nach mehreren G29 befehlen Ausschau hält. Mit `G29 S0` kann man sich das aktuelle Mesh ausgeben lassen.
 >
->Alternativ kann man auch die Zeile `M420 S1` aus dem Startcode löschen, sodass das Mesh-Leveling deaktiviert wird. Dann findet aber auch kein Ausgleich von Unebenheiten des Bettes statt.
+>Alternativ kann man auch die Zeile `M420 S0` in den Startcode einfügen, sodass das Mesh-Leveling deaktiviert wird. Dann findet aber auch kein Ausgleich von Unebenheiten des Bettes statt. Egal, ob ein Mesh hinterleg ist, oder nicht.
 >
 >OctoPrint meldet hierbei übrigens gern "_The firmware of your printer has reported an error._" und bricht den Druck direkt ab.
 
