@@ -166,11 +166,6 @@ Für die nächsten Schritte brauchen wir den Drucker, einen PC und Pronterface
 
 Ab jetzt muss man nie wieder etwas ändern. Das Autoleveling kann jederzeit ausgeführt werden. Nach dem erfolgreichen Durchlauf wird das erstellte Mesh automatisch gespeichert.
 
-## Anwendung
-
-Um das Mesh-Leveling vor dem Druck auch zu laden und zu "beachten", muss im Startcode nach dem G28 folgendes eingefügt werden:
-**M420 S1**
-
 Das war's.
 
 Hier ist das Auto-Leveling in Action zu sehen:
