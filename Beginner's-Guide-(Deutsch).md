@@ -298,7 +298,7 @@ Dies hat jedoch zur Folge, dass der Originallüfter von Anycubic nun 30% schnell
 
 Dieser Schritt ist optional. Wer möchte, kann sich hier meinen persönlichen Start- und Endcode für Cura anschauen. Die Erklärung befindet sich in den Kommentaren. Wenn ein Gcode unklar ist, empfehle ich, die offizielle Marlin-Dokumentation (auch dort verlinkt) zu lesen.
 
-https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line
+https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Start-and-Endcode-with-preheat-and-purge-line
 
 ## 9. Extruder kalibrieren
 
