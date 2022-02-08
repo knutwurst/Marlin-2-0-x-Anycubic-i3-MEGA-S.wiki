@@ -154,11 +154,6 @@ For the next steps we need the printer, a PC and Pronterface
 
 From now on you never have to change anything again. Autoleveling can be carried out at any time. After the successful run, the created mesh is automatically saved.
 
-## Application
-
-In order to load and "observe" the mesh leveling before printing, the following must be added in the start code after the G28:
-**M420 S1**
-
 That's it
 
 Here is the auto-leveling in action:
