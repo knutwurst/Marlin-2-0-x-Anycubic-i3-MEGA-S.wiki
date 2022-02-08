@@ -26,7 +26,7 @@ Inhalt (Deutsch):
 
 - [Fragestellung: Gegen welchen Lüfter soll ich den Lüfter im Netzteil austauschen?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F)
 
-- [Start- und Endcode für Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
+- [Start- und Endcode für Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Start-and-Endcode-with-preheat-and-purge-line)
 
 
 ---
@@ -62,6 +62,6 @@ Contents (English):
 
 - [Question: Which Fan should I use for the Power Supply?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Which-fan-should-I-replace-the-fan-in-the-power-supply-with%3F)
 
-- [Start and end code for Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Cura-Start--and-Endcode-with-preheat-and-purge-line)
+- [Start and end code for Cura](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Start-and-Endcode-with-preheat-and-purge-line)
 
 
