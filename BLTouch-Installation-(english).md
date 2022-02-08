@@ -36,61 +36,61 @@ The wiring is comparatively simple, since the i3 Mega (M/S/X) already has an unu
 
 The following diagram comes *not* from me, but from a user in some forum. unfortunately I don't know who the author is and I just hope that I can use the diagram like that. (To the author of the diagram : If that's not okay, please contact me)
 
-![BLTouch wiring](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_wiring.jpg)
+[[/images/bltouch_wiring.jpg]]
 
 
 ### Alternative wiring
 
 The user [will-stevenson](https://github.com/will-stevenson) drew my attention to the fact that you can use the G1-G2-G3 pins instead of the 2-pin header if you have H3 and H4 bridges (see: https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/12). This gives you a cleaner solution that doesn't look so tinkered. To do this, you have to swap the 2-pin connector on the BLTouch sensor for a 3-pin.
 
-![BLTouch wiring](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_wiring_alt.jpg)
+[[/images/bltouch_wiring_alt.jpg]]
 
 ### MEGA Pro wiring
 
 The user [Stefan Kalscheuer](https://github.com/stklcode) draws my attention in [this ticket](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/210) to the fact that the wiring of the MEGA Pro is different and he has documented two solutions to elegantly connect the BL Touch Sensor to the MEGA Pro. The free "X-Stop" connection can be used if you either change the two lines **A5** and **B5** in the upper green connector, or change the `Z_MIN_PROBE_PIN` (2) to the` X_STOP_PIN` (3) in the source code.
 
-![BLTouch wiring](https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_wiring_alt2.jpg)
+[[/images/bltouch_wiring_alt2.jpg]]
 
 
 One of the servo extensions is led out past the top of the board. So that nothing gets stuck. There is enough space in front of the connector for the cable. The circuit board can then be screwed tight:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_02.jpg | width = 800px]]
+[[/images/bltouch_02.jpg | width = 800px]]
 
 
 
 The long cables can either be shortened or tamed with a cable tie ;)
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_03.jpg | width = 800px]]
+[[/images/bltouch_03.jpg | width = 800px]]
 
 
 
 And this is what it should look like when you have installed the board with the new pin header:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_01.jpg | width = 800px]]
+[[/images/bltouch_01.jpg | width = 800px]]
 
 
 
 When routing the cables to the hotend you have to be careful not to tear off the heating cartridge:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_04.jpg | width = 800px]]
+[[/images/bltouch_04.jpg | width = 800px]]
 
 
 
 When the sensor is properly seated, the retracted tip should look like this. When extended, it must protrude further than the nozzle.
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_06.jpg | width = 800px]]
+[[/images/bltouch_06.jpg | width = 800px]]
 
 
 
 And this is how it looks assembled. We simply put the servo cable into the black guide tube...
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_05.jpg | width = 800px]]
+[[/images/bltouch_05.jpg | width = 800px]]
 
 
 
 ...where it comes out at the end:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_07.jpg | width = 800px]]
+[[/images/bltouch_07.jpg | width = 800px]]
 
 
 The three wires of the BL Touch sensor control the servo, which can extend and retract the tip. These must be plugged correctly onto the pins of the Trigorilla mainboard. It is important to note which board you have (TRIGORILLA_14 v1.0 or v1.1), since the pin assignment has changed here. So please don't just plug it in and hope, but check very carefully whether the pins are correct and you have selected the right board.
@@ -98,20 +98,20 @@ The three wires of the BL Touch sensor control the servo, which can extend and r
 
 The second servo extension is laid into the printer and connects the first extension to the mainboard. You can pull it directly between the sockets on the Anycubic Hub board without change:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_08.jpg | width = 800px]]
+[[/images/bltouch_08.jpg | width = 800px]]
 
 And then put it up under the mainboard to the servo port:
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_09.jpg | width = 800px]]
+[[/images/bltouch_09.jpg | width = 800px]]
 
 
 In order to properly connect the BLTouch to the Trigorilla Board, + 5V and –GND must be swapped in most cases so that the assignment on the board is correct. The plug must not simply be plugged in. The pins must first be removed from the connector and then reinserted in the order described above. + 5V is down, ground / GND in the middle and the servo pin up.
 
 As the user [Denise](https://github.com/didadum) informed me, there are from [Creality](https://www.creality3dshop.eu/collections/accessories/products/creality3d-bl-touch-auto-bed-leveling-sensor-for-cr-10-cr-10mini-ender-3-ender-5) a sensor that can also be installed and which already has the correct pin assignment. So please be careful when installing that you don't accidentally mix up + and - !
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_switch_cable.jpg | width = 800px ]]
+[[ /images/bltouch_switch_cable.jpg | width = 800px ]]
 
-[[https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/bltouch_10.jpg | width = 800px]]
+[[ /images/bltouch_10.jpg | width = 800px ]]
 
 ### Test 1
 
