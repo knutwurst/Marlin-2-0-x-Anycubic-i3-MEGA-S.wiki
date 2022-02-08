@@ -10,24 +10,24 @@ Mit BIGTREETECH/PoPprint habe ich sehr schlechte Erfahrungen gemacht, bei denen 
 
 Der Blick in den Drucker ist erst einmal erschreckend, doch da auch die Chinesen nur mit Wasser kochen, ist der Inhalt wirklich überschaubar. Oben rechts finden wir das Mainboard, an dem alles angeschlossen ist. Das links ist das Netzteil. Davon lassen wir die Finger.
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/printer_open.jpg | width = 800px ]]
+[[ /images/printer_open.jpg | width = 800px ]]
 
 **2. Lüfter entfernen**
 
 Der kleine Lüfter, welcher über dem Board hängt muss erst einmal entfernt werden, so dass wir freien Blick auf (hier roten) Motortreiber haben.
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/mobo_with_stepperdrivers.jpg | width = 800px ]]
+[[ /images/mobo_with_stepperdrivers.jpg | width = 800px ]]
 
 **3. Alte A4899 Motortreiber entfernen**
 
 Die alten Treiber, stecken relativ Fest auf dem Board. Mit einer breiten Zange lassen sie sich aber einfach entfernen. Wichtig ist, sie in der Reihenfolge aufzubewahren, in der sie hier eingesteckt wurden!
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/mobo_without_stepperdrivers.jpg | width = 800px ]]
+[[ /images/mobo_without_stepperdrivers.jpg | width = 800px ]]
 
 **4. Neue Treiber einstecken**
 
 Jetzt werden die neuen Treiber eingesteckt. **Hierbei ist es extrem wichtig, auf die Polarität zu achten!** Es ist völlig egal, wie die Treiber von oben aussehen. Das ausschlaggebende ist die Belegung wie auf dem Foto zu sehen ist. Macht man es falsch, röstet man sich zu 100% das Mainboard und die Treiber.
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/stepper_closeup.jpg | width = 800px ]]
+[[ /images/stepper_closeup.jpg | width = 800px ]]
 
 **5. Referenzspannung einstellen**
 
@@ -44,7 +44,7 @@ Da bei TMC Treibern die Motor-Ausgänge genau anders herum verdrahtet sind, wür
 
 Wer jetzt noch Lust hat, kann den alten Lüfter noch gegen etwas leiseres ersetzen. Ich rate hierbei dringend von einem gedruckten Windkanal (Fanduct) ab, da dieser nicht mit Axiallüftern arbeiten kann und die Luft sich darin eher staut. Stattdessen hat es sich als sinnvoll erwiesen, einfach einen oder zwei leisere Lüfer über das Board zu setzen.
 
-[[ https://raw.githubusercontent.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/master/images/new_mobo_fans.jpg | width = 800px ]]
+[[ /images/new_mobo_fans.jpg | width = 800px ]]
 
 ***
 
