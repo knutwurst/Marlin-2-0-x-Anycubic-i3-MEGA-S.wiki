@@ -160,7 +160,7 @@ Für die nächsten Schritte brauchen wir den Drucker, einen PC und Pronterface
 15. Mit **G1 Z-1** bzw **G1 Z-0.1** oder **G1 Z-0.02** die Düse langsam absenken, bis sich das Papier nur noch schwer bewegen lässt.
 16. **M114** = Aktuelle Position der Düse -> Merken! (z.B. Recv: X:38.00 Y:38.00 Z:0.70 E:0.00 Count X:3200 Y:3200 Z:520)
 17. Z-Wert aus Punkt 16 von dem aus Punkt 10 abziehen -> 1,30 - 0,7 = **0,6 mm** -> Das ist unser Z-Offset.
-18. **M851 Z-0.6**
+18. **M851 Z-0.6** (Achtung! Negatives Vorzeichen!)
 19. **M500**
 20. Über das Display noch einmal BL Touch leveling ausführen. Fertig.
 
