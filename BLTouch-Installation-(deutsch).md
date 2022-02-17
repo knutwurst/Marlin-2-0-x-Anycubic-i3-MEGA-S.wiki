@@ -138,7 +138,7 @@ Die Installation kann wie gewohnt über Cura geschehen. Wenn du dir nicht sicher
 
 ### Test 2
 
-Starte über das Special-Menu das BLTouch Leveling. Nach dem Fahren auf Home hebt die Düse sich an und fährt auf den ersten Punkt bei X40 Y40 und sollte dann die Spitze des Sensors ausfahren. Falls das nicht passiert **SOFORT** den Drucker ausschalten und die Firmware mit der **_11** Markierung probieren. Wenn es dann immer noch nicht klappt, ist die Verkabelung nicht korrekt.
+Starte über das Special-Menu das Autoleveling. Nach dem Fahren auf Home hebt die Düse sich an und fährt auf den ersten Punkt bei X40 Y40 und sollte dann die Spitze des Sensors ausfahren. Falls das nicht passiert **SOFORT** den Drucker ausschalten und die Firmware mit der **_11** Markierung probieren. Wenn es dann immer noch nicht klappt, ist die Verkabelung nicht korrekt.
 
 ## Konfiguration
 
@@ -163,7 +163,7 @@ Für die nächsten Schritte brauchen wir den Drucker, einen PC und Pronterface
 17. Z-Wert aus Punkt 16 von dem aus Punkt 10 abziehen -> 1,30 - 0,7 = **0,6 mm** -> Das ist unser Z-Offset.
 18. **M851 Z-0.6** (Achtung! Negatives Vorzeichen!)
 19. **M500**
-20. Über das Display noch einmal BL Touch leveling ausführen. Fertig.
+20. Über das Display noch einmal das Autoleveling ausführen. Fertig.
 
 Ab jetzt muss man nie wieder etwas ändern. Das Autoleveling kann jederzeit ausgeführt werden. Nach dem erfolgreichen Durchlauf wird das erstellte Mesh automatisch gespeichert.
 
