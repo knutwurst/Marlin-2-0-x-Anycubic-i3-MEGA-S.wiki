@@ -51,7 +51,7 @@ Also so, wie man es kauft. Das hat alles schon einen Sinn.
 
 ## Gibt es eine günstigere Alternative?
 Meine Empfehlung, falls man unbedingt das alte Netzteil behalten will:
-Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weniger laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser Sunon MagLev hier mit 60 Millimetern](https://s.click.aliexpress.com/e/_9x5pNV) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
+Kauft euch einen neuen Lüfter, der einen ähnlichen Luftdurchsatz wie der Originale besitzt, aber dabei weniger laut ist. Eine klare Kaufempfehlung sind die MagLev Lüfter von Sunon, da diese günstig und zudem extrem lange haltbar sind. [Dieser Sunon MagLev HA60151V4](https://s.click.aliexpress.com/e/_9A6mlZ) kann 1 zu 1 ausgetauscht werden und ist eine ganze Ecke leiser, als der alte Vibrationskünstler im Billignetzteil von Anycubic.
 
 
 Meinetwegen könnt ihr machen was ihr wollt. Aber bitte hört auf, anderen Neulingen so einen Mod zu empfehlen. 
