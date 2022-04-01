@@ -35,6 +35,10 @@ Hierzu habe ich leider noch keine Fotos, doch im Grunde muss man nur ein Multime
 
 Hierbei sollte die Vref nicht 1,0V unterschreiten, da wir sonst nicht genug Kraft auf den Achsen haben. Der Extruder (E0) kann beim alten Mega M Extruder auch gerne 1,2V bekommen. Der neuere Titan Clone vom Mega S benötigt weniger und kann auch mit 1V gefahren werden.
 
+Eine sehr gute Zusammenfassung und eine Anleitung, wie man die Referenzspannung berechnet und misst, findet sich auf der Seite von Watterrott: https://learn.watterott.com/de/silentstepstick/faq/
+
+Hier sind nicht nur die Treiber sehr empfehlenswert, sondern auch der Support.
+
 
 **6. Firmware installieren**
 
