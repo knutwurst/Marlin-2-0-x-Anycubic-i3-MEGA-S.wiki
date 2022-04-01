@@ -35,6 +35,10 @@ Unfortunately, I don't have any photos for this yet, but basically you just have
 
 The Vref should not fall below 1.0V, otherwise we will not have enough power on the axles. The extruder (E0) can also get 1.2V with the old Mega M extruder. The newer Titan Clone from the Mega S requires less and can also be driven with 1V.
 
+A very good summary and instructions on how to calculate and measure the reference voltage can be found on the Watterrott website: https://learn.watterott.com/en/silentstepstick/faq/
+
+Not only the drivers are highly recommended, but also the support.
+
 
 **6. Install firmware**
 
