@@ -52,6 +52,12 @@ Wer will, kann jetzt die Platine am Gehäuse befestigen. Ich habe dazu eines der
 
 [[ /images/ESP_05.jpg | width = 800px ]]
 
+## Wifi in der Firmware aktivieren
+
+Um die WLAN Funktionalität auch nutzen zu können, muss diese in der Firmware erst aktiviert werden. Hierzu müssen die beiden Zeilen `SERIAL_PORT_2` und `BAUDRATE_2` einkommentiert werden, wie im Screenshot zu sehen. Erst dann ist der vorkonfigurierte zweite Port auch aktiv und die Kommunikation mit dem WLAN Modul funktioniert. 
+
+[[ /images/ESP_Firmware_Enable.jpg | width = 800px ]]
+
 ## ESP Firmware Flashen
 
 Um die Firmware zu flashen, verbinden wir den ESP01 mit dem ESP Programmer und stecken diesen an einen freien USB Port. Dazu laden wir uns noch die [ESP3D Firmware für das ESP01 Modul](https://github.com/knutwurst/ESP3D/releases) herunter.
