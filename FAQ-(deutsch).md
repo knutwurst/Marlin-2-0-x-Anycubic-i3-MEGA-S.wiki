@@ -6,7 +6,7 @@
 
 ## Wieso sehen Drucke mit 0,1mm Layerhöhe oft schlechter und unsauberer aus als bei 0,2mm?
 
->Der meisten Anycubic Drucker (und auch alle anderen Drucker mit Motoren, die 1,8° pro Schritt machen) können keinen 0,1mm Layerhöhe drucken.
+>Der meisten Anycubic Drucker (und auch alle anderen Drucker mit Motoren, die 1,8° pro Schritt machen) können keine 0,1mm Layerhöhe drucken.
 >
 >Deine Layerhöhe muss ein Vielfaches von 0,04 sein.
 >
