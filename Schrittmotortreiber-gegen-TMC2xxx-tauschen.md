@@ -39,6 +39,8 @@ Eine sehr gute Zusammenfassung und eine Anleitung, wie man die Referenzspannung 
 
 Hier sind nicht nur die Treiber sehr empfehlenswert, sondern auch der Support.
 
+Außerdem hat der User [OHacks](https://github.com/OHacks) [hier ausführlich dokumentiert](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/331), welche Werte Anycubic verwendet und wie man diese auf Motortreiber von Trinamic (z.B. TMC2208) überträgt. Siehe: https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/issues/331
+
 
 **6. Firmware installieren**
 
