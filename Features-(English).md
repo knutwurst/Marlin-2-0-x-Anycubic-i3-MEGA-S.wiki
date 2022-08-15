@@ -12,6 +12,7 @@
  * Full Support for all [Anycubic Touchscreens](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Types-of-Anycubic-Touchscreens)
  * Part cooling fan now runs at 100% instead of 70%
  * Pause & filament change function
+ * Automatic shutdown of the printer (4MAX Pro V2 only)
  * Automatic EEPROM initialization
  * Filament runout sensor can be temporarily deactivated in the menu
  * [Print bed size enlarged to 225 x 220 x 210 mm](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Set-new-print-bed-size)
