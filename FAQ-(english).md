@@ -117,3 +117,9 @@
 >2. Allow any movement outside of the end stops.
 >
 >I opted for the second option, because manual driving often means you know exactly what you are doing and can keep an eye on the nozzle. The prerequisite for homing would cause more problems if there is still a component on the print bed.
+
+
+## I installed a BLTouch sensor in my i3 MEGA/MEGA S/MEGA PRO, but one side of the print bed has a higher distance to the nozzle than the other. But that only affects the difference between the left and right side.
+
+> This is neither a problem with the firmware nor with your installation. Rather, there is a design-related hardware issue. The two superimposed rods of the X-guide are not 100% on top of each other, but slightly twisted. Because one of the two rods is further forward or further back, the rotation of the entire X axis changes and the nozzle raises or lowers accordingly. The problem was described very well by [Hansi in his blog](https://habitoti.de/wordpress/bltouch-frustration/). As a solution, you can either try to align both rods/axles absolutely the same, or you can compensate for this by calculating the deviation and telling the slicer when printing. There is also a [tool that solves this problem](https://habitoti.de/wordpress/mesh-adjustment-tool/).
+Many thanks and a big compliment to Hansi, who identified, solved and documented this problem!
