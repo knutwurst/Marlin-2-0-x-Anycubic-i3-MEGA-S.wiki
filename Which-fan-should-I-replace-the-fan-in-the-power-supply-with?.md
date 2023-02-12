@@ -25,7 +25,7 @@ This is entirely hypothetical and even I don't think it's easy to pull off, but 
 And then I see YouTube videos in which some people screw power supply units completely inexperienced, swap metal for plastic, fast fans with throughput through SuperSilent PC fans that only stir the air and then claim that they are "professionally modding" here.
 bullshit You build a life-threatening error source in your printer.
 
-And hey, you modify a 15 euro power supply with a 20 euro fan instead of buying a brand name power supply from Meanwell for [40 euros](https://s.click.aliexpress.com/e/_A5XVjb), which has a temperature controlled fan and is quiet anyway?
+And hey, you modify a 15 euro power supply with a 20 euro fan instead of buying a brand name power supply from Meanwell LRS-350 for [45 Dollars](https://s.click.aliexpress.com/e/_DCLVVwZ), which has a temperature controlled fan and is quiet anyway?
 
 I can not believe it.
 
