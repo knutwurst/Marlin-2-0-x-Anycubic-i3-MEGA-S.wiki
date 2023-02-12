@@ -27,7 +27,7 @@ Das ist völlig hypothetisch und selbst ich denke nicht, dass man das einfach so
 Und dann sehe ich Youtube-Videos in denen einige Menschen völlig unbedarft an Netzteilen schrauben, Metall durch Plastik tauschen, schnelle Lüfter mit Durchsatz durch SuperSilent PC Lüfter, die nur mal in der Luft rühren und behaupten dann, dass man hier "professionell modded".
 Bullshit. Man baut sich eine lebensgefährliche Fehlerquelle in seinen Drucker. 
 
-Und hey, man modifiziert mit einem 20-Euro-Lüfter ein 15-Euro-Netzteil, statt sich für [40 Euro ein Markennetzteil von Meanwell](https://s.click.aliexpress.com/e/_A5XVjb) zu kaufen, welches einen temperaturgeregelten Lüfter hat und sowieso leise ist?
+Und hey, man modifiziert mit einem 20-Euro-Lüfter ein 15-Euro-Netzteil, statt sich für [40 Euro ein Markennetzteil LRS-350 von Meanwell](https://s.click.aliexpress.com/e/_DCLVVwZ) zu kaufen, welches einen temperaturgeregelten Lüfter hat und sowieso leise ist?
 
 Ich fasse es nicht. 
 
