@@ -12,7 +12,7 @@
  * Volle Unterstützung aller [Anycubic Touchscreens](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Types-of-Anycubic-Touchscreens)
  * Bauteilkühler läuft nun auf 100% statt maximal 70%
  * Pause & Filamentwechselfunktion
- * Laser Gravur Funtkion via USB (nur Mega Pro)
+ * Laser Gravur Funktion via USB (nur Mega Pro)
  * Automatische Abschaltung des Druckers (nur 4MAX Pro V2)
  * Automatische EEPROM Initialisierung
  * Filament Runout Sensor kann im Menü temporär deaktiviert werden
