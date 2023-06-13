@@ -22,7 +22,7 @@ Hier setzt das Update-Problem ein.
 Wenn die neue Firmware auch nur ein einziges Zeichen im EEPROM an einer anderen Stelle erwartet, funktioniert das gesamte Konzept nicht mehr und es ist erforderlich, dass man lieber den gesamten Speicher neu anlegt, um sicher sein zu können, dass alles an Ort und Stelle ist.
 
 
-_Aber bei einigen Firmwares bleiben die Einstellungen trotz Update erhalten, wie kann das sein? Ich konnte von der 1.2.0 auf die 1.3.1 Updaten, ohne das EEPROM initialisieren zu müssen._
+_"Aber bei einigen Firmwares bleiben die Einstellungen trotz Update erhalten, wie kann das sein? Ich konnte von der 1.2.0 auf die 1.3.1 Updaten, ohne das EEPROM initialisieren zu müssen."_
 
 Ja, richtig. Das liegt daran, dass der "Unterbau" der Firmware gleich geblieben ist, und sich nur Funktional einiges geändert hat. Es war also möglich, die Einstellungen über mehrere Firmwareversionen hinweg beizubehalten. Allerdings sei hier angemerkt, dass sich im Laufe der Zeit auch die Grundeinstellungen teilweise geändert haben und übernommenen Einstellungen eventuell nicht ideal für den Drucker waren. Funktioniert hat es jedoch.
 
