@@ -26,7 +26,7 @@ Inhalt (Deutsch):
 
 - [Fragestellung: Gegen welchen Lüfter soll ich den Lüfter im Netzteil austauschen?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Gegen-welchen-Lüfter-soll-ich-den-Lüfter-im-Netzteil-austauschen%3F)
 
-- [Fragestellung: Wie übertrage ich die Einstellungen bei einem Firmware-Versionsupgrade=](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Versions-Upgrade-und-Übertragung-der-Einstellungen)
+- [Fragestellung: Wie übertrage ich die Einstellungen bei einem Firmware-Versionsupgrade?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Versions-Upgrade-und-Übertragung-der-Einstellungen)
 
 - [Start- und Endcode für Cura/PrusaSlicer](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Start-and-Endcode-with-preheat-and-purge-line)
 
