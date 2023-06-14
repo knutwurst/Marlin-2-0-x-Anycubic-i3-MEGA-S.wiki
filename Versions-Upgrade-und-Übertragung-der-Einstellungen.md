@@ -121,7 +121,7 @@ echo:  M92 X80.00 Y80.00 Z400.00 E393.00
 ```
 
 Wir können und also einfach die Zeile 
-```sh
+```console
 M92 X80.00 Y80.00 Z400.00 E393.00
 ```
 kopieren, und direkt nach dem Flashen der neuen Firmware einfügen. Genauso funktioniert das bei allen anderen Punkten. Selbst das Mesh besteht nur aus einer Reihe G29 Befehlen (für jeden Punkt auf dem Bett einen), welche man sich speichern kann.
