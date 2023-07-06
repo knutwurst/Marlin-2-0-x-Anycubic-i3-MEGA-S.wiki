@@ -64,6 +64,8 @@ Contents (English):
 
 - [Question: Which Fan should I use for the Power Supply?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Which-fan-should-I-replace-the-fan-in-the-power-supply-with%3F)
 
+- [Question: How do I transfer the settings for a firmware version upgrade?](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Version-Upgrade-and-how-to-keep-the-stored-settings)
+
 - [Start and end code for Cura/PrusaSlicer](https://github.com/knutwurst/Marlin-2-0-x-Anycubic-i3-MEGA-S/wiki/Start-and-Endcode-with-preheat-and-purge-line)
 
 
