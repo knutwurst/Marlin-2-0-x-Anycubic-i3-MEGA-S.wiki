@@ -79,7 +79,7 @@ Herzlichen Glückwunsch! Du hast das erste Mal eine Firmware kompiliert! :)
 
 Hier gibt es zwei Möglichkeiten. Entweder, man schließt den Drucker direkt an dem PC an, auf dem auch VSCode installiert ist und klickt statt auf "build" diesmal auf **Upload**. PlatformIO kümmert sich um den Rest und die Firmware wird direkt auf den Drucker geladen.
 
-Die zweite Möglichkeit ist das Sichern der .hex-Datei, um diese dann über Cura oder Octoprint zu installieren. Hierzu gehen wir genau in den Ordner, in dem sich der Quellcode befindet. Möglicherweise müssen versteckte Dateien angezeigt werden, doch der Ort, an dem sich die Firmware befindet, ist immer derselbe: **/Firmwareordner/Marlin/.pio/build/[VARIANTE]/firmware.hex**
+Die zweite Möglichkeit ist das Sichern der .hex-Datei, um diese dann über Cura oder Octoprint zu installieren. Hierzu gehen wir genau in den Ordner, in dem sich der Quellcode befindet. Möglicherweise müssen versteckte Dateien angezeigt werden, doch der Ort, an dem sich die Firmware befindet, ist immer derselbe: **/Firmwareordner/.pio/build/[VARIANTE]/firmware.hex**
 
 [[ /images/platformio_07_build_finished.jpg | width = 300px ]]
 
