@@ -158,16 +158,17 @@ Für die nächsten Schritte brauchen wir den Drucker, einen PC und Pronterface
 11. [`G90`](https://marlinfw.org/docs/gcode/G090.html) (Absolute Positionierung einschalten)
 12. [`G1 X38 Y15 F4000`](https://marlinfw.org/docs/gcode/G000-G001.html) (BL Touch Sensor an genau dieselbe Position fahren, an der die Düse eben war)
 13. [`G91`](https://marlinfw.org/docs/gcode/G091.html) (Relative Positionierung aktivieren)
-14. Ein Blatt Papier unter die Düse legen
-15. Mit [`G1 Z-1`](https://marlinfw.org/docs/gcode/G000-G001.html) bzw. [`G1 Z-0.1`](https://marlinfw.org/docs/gcode/G000-G001.html) oder [`G1 Z-0.02`](https://marlinfw.org/docs/gcode/G000-G001.html) die Düse langsam absenken, bis sich das Papier nur noch schwer bewegen lässt.
-16. [`M114`](https://marlinfw.org/docs/gcode/M114.html) = Aktuelle Position der Düse ermitteln und merken! (z.B. Recv: X:38.00 Y:38.00 Z:0.70 E:0.00 Count X:3200 Y:3200 Z:520)
-17. Punkt, an dem Düse das Bett berührte (16) von dem Punkt an dem der Sensor auslöste (10) abziehen -> 1,30 - 0,7 = **0,6 mm** -> Das ist unser Z-Offset.
-18. [`M851 Z-0.6`](https://marlinfw.org/docs/gcode/M851.html) (Z-Offset speichern. Achtung! Negatives Vorzeichen!)
-19. [`M500`](https://marlinfw.org/docs/gcode/M500.html) (Einstellungen im EEPROM sichern)
-20. [`G28`](https://marlinfw.org/docs/gcode/G028.html) (Auf Home Position fahren)
-21. [`M211 S1`](https://marlinfw.org/docs/gcode/M211.html) (Software-Endstops einschalten)
-22. [`G29`](https://marlinfw.org/docs/gcode/G029-abl-bilinear.html) (Das erste Mal das AutoLeveling ausführen. Sicherheitshalber mit Software-Endstops um die Düse im Fehlerfall aufzuhalten)
-23. Nach Abschluss entweder mit [`M500`](https://marlinfw.org/docs/gcode/M500.html) das Mesh sichern, oder von nun an über das Special Menu sowohl Z-Offset einstellen als auch jederzeit ein neues AutoLeveling starten.
+14. [`M211 S0`](https://marlinfw.org/docs/gcode/M211.html) (Software-Endstops ausschalten)
+15. Ein Blatt Papier unter die Düse legen
+16. Mit [`G1 Z-1`](https://marlinfw.org/docs/gcode/G000-G001.html) bzw. [`G1 Z-0.1`](https://marlinfw.org/docs/gcode/G000-G001.html) oder [`G1 Z-0.02`](https://marlinfw.org/docs/gcode/G000-G001.html) die Düse langsam absenken, bis sich das Papier nur noch schwer bewegen lässt.
+17. [`M114`](https://marlinfw.org/docs/gcode/M114.html) = Aktuelle Position der Düse ermitteln und merken! (z.B. Recv: X:38.00 Y:38.00 Z:0.70 E:0.00 Count X:3200 Y:3200 Z:520)
+18. Punkt, an dem Düse das Bett berührte (17) von dem Punkt an dem der Sensor auslöste (10) abziehen -> 1,30 - 0,7 = **0,6 mm** -> Das ist unser Z-Offset.
+19. [`M851 Z-0.6`](https://marlinfw.org/docs/gcode/M851.html) (Z-Offset speichern. Achtung! Negatives Vorzeichen!)
+20. [`M500`](https://marlinfw.org/docs/gcode/M500.html) (Einstellungen im EEPROM sichern)
+21. [`G28`](https://marlinfw.org/docs/gcode/G028.html) (Auf Home Position fahren)
+22. [`M211 S1`](https://marlinfw.org/docs/gcode/M211.html) (Software-Endstops einschalten)
+23. [`G29`](https://marlinfw.org/docs/gcode/G029-abl-bilinear.html) (Das erste Mal das AutoLeveling ausführen. Sicherheitshalber mit Software-Endstops um die Düse im Fehlerfall aufzuhalten)
+24. Nach Abschluss entweder mit [`M500`](https://marlinfw.org/docs/gcode/M500.html) das Mesh sichern, oder von nun an über das Special Menu sowohl Z-Offset einstellen als auch jederzeit ein neues AutoLeveling starten.
 
 
 
