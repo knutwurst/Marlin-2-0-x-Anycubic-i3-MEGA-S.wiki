@@ -140,7 +140,7 @@ Die Installation kann wie gewohnt über Cura geschehen. Wenn du dir nicht sicher
 
 Starte über das Special-Menu das Autoleveling. Nach dem Fahren auf Home hebt die Düse sich an und fährt auf den ersten Punkt bei X40 Y40 und sollte dann die Spitze des Sensors ausfahren. Falls das nicht passiert **SOFORT** den Drucker ausschalten und die Firmware mit der **_11** Markierung probieren. Wenn es dann immer noch nicht klappt, ist die Verkabelung nicht korrekt.
 
-## Konfiguration
+## Ermittlung und Konfiguration des Z-Offsets
 
 Für die nächsten Schritte brauchen wir den Drucker, einen PC und Pronterface
 
